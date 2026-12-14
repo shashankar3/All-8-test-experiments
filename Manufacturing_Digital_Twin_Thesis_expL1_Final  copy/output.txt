@@ -1,0 +1,1024 @@
+======================================================================
+L1.2 - MLE vs MoM BASELINE COMPARISON
+======================================================================
+
+======================================================================
+L1.2 - PARAMETER ESTIMATION ACCURACY
+======================================================================
+Distribution families: 5
+Sample sizes: (20, 50, 100, 200)
+Replications per configuration: 30
+Total planned replications: 600
+======================================================================
+
+
+DISTRIBUTION: NORMAL
+True parameters: {'mu': 10.0, 'sigma': 2.0}
+
+  Sample size: 20
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 246.606
+      Completed jobs: 20
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.953 | COMPLETED=    13.442 | DURATION=  10.489
+      Job   2: START=    15.491 | COMPLETED=    25.432 | DURATION=   9.942
+      Job   3: START=    28.444 | COMPLETED=    37.485 | DURATION=   9.041
+      Job  18: START=   214.480 | COMPLETED=   221.268 | DURATION=   6.788
+      Job  19: START=   223.995 | COMPLETED=   235.465 | DURATION=  11.471
+      Job  20: START=   238.669 | COMPLETED=   246.606 | DURATION=   7.937
+    [1/600] Replication 1/30 completed | Seed: 1730179183
+    [2/600] Replication 2/30 completed | Seed: 3445984249
+    [3/600] Replication 3/30 completed | Seed: 133784478
+    [4/600] Replication 4/30 completed | Seed: 4119000441
+    [5/600] Replication 5/30 completed | Seed: 168891599
+    [6/600] Replication 6/30 completed | Seed: 3741960312
+    [7/600] Replication 7/30 completed | Seed: 3803312515
+    [8/600] Replication 8/30 completed | Seed: 1724335100
+    [9/600] Replication 9/30 completed | Seed: 2601253976
+    [10/600] Replication 10/30 completed | Seed: 666439261
+    [11/600] Replication 11/30 completed | Seed: 1989731724
+    [12/600] Replication 12/30 completed | Seed: 4222801827
+    [13/600] Replication 13/30 completed | Seed: 1497345240
+    [14/600] Replication 14/30 completed | Seed: 422203302
+    [15/600] Replication 15/30 completed | Seed: 3696540962
+    [16/600] Replication 16/30 completed | Seed: 342584338
+    [17/600] Replication 17/30 completed | Seed: 380973591
+    [18/600] Replication 18/30 completed | Seed: 412567585
+    [19/600] Replication 19/30 completed | Seed: 2778509288
+    [20/600] Replication 20/30 completed | Seed: 1796709260
+    [21/600] Replication 21/30 completed | Seed: 483373134
+    [22/600] Replication 22/30 completed | Seed: 2884625217
+    [23/600] Replication 23/30 completed | Seed: 447780993
+    [24/600] Replication 24/30 completed | Seed: 3723425496
+    [25/600] Replication 25/30 completed | Seed: 2409601169
+    [26/600] Replication 26/30 completed | Seed: 3423719660
+    [27/600] Replication 27/30 completed | Seed: 2096243879
+    [28/600] Replication 28/30 completed | Seed: 331794517
+    [29/600] Replication 29/30 completed | Seed: 3643411454
+    [30/600] Replication 30/30 completed | Seed: 704837082
+
+  Completed 30 independent replications for normal, n=20.
+    mu: True=10.000000 | Mean estimate=10.002918 | Bias=0.002918 | RMSE=0.457029
+    sigma: True=2.000000 | Mean estimate=1.918174 | Bias=-0.081826 | RMSE=0.351124
+
+  Sample size: 50
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 589.885
+      Completed jobs: 50
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.415 | COMPLETED=    13.177 | DURATION=  11.762
+      Job   2: START=    14.589 | COMPLETED=    24.251 | DURATION=   9.662
+      Job   3: START=    25.912 | COMPLETED=    35.891 | DURATION=   9.979
+      Job  48: START=   553.833 | COMPLETED=   565.476 | DURATION=  11.644
+      Job  49: START=   567.305 | COMPLETED=   576.488 | DURATION=   9.183
+      Job  50: START=   578.462 | COMPLETED=   589.885 | DURATION=  11.422
+    [31/600] Replication 1/30 completed | Seed: 2214363312
+    [32/600] Replication 2/30 completed | Seed: 3278850172
+    [33/600] Replication 3/30 completed | Seed: 4105534018
+    [34/600] Replication 4/30 completed | Seed: 2303074477
+    [35/600] Replication 5/30 completed | Seed: 2710117319
+    [36/600] Replication 6/30 completed | Seed: 1411426655
+    [37/600] Replication 7/30 completed | Seed: 1730990364
+    [38/600] Replication 8/30 completed | Seed: 487073891
+    [39/600] Replication 9/30 completed | Seed: 3982412269
+    [40/600] Replication 10/30 completed | Seed: 3232409817
+    [41/600] Replication 11/30 completed | Seed: 50077835
+    [42/600] Replication 12/30 completed | Seed: 2000095700
+    [43/600] Replication 13/30 completed | Seed: 4262504841
+    [44/600] Replication 14/30 completed | Seed: 2018614967
+    [45/600] Replication 15/30 completed | Seed: 3934050333
+    [46/600] Replication 16/30 completed | Seed: 4062951086
+    [47/600] Replication 17/30 completed | Seed: 1418511531
+    [48/600] Replication 18/30 completed | Seed: 471377774
+    [49/600] Replication 19/30 completed | Seed: 3850409352
+    [50/600] Replication 20/30 completed | Seed: 89679604
+    [51/600] Replication 21/30 completed | Seed: 1757284229
+    [52/600] Replication 22/30 completed | Seed: 4206056182
+    [53/600] Replication 23/30 completed | Seed: 2411555792
+    [54/600] Replication 24/30 completed | Seed: 3007138554
+    [55/600] Replication 25/30 completed | Seed: 1882426339
+    [56/600] Replication 26/30 completed | Seed: 806835647
+    [57/600] Replication 27/30 completed | Seed: 2087828023
+    [58/600] Replication 28/30 completed | Seed: 3152668045
+    [59/600] Replication 29/30 completed | Seed: 2146153666
+    [60/600] Replication 30/30 completed | Seed: 2111454162
+
+  Completed 30 independent replications for normal, n=50.
+    mu: True=10.000000 | Mean estimate=10.049062 | Bias=0.049062 | RMSE=0.249360
+    sigma: True=2.000000 | Mean estimate=1.974997 | Bias=-0.025003 | RMSE=0.233559
+
+  Sample size: 100
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 1194.965
+      Completed jobs: 100
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.475 | COMPLETED=    14.328 | DURATION=  12.853
+      Job   2: START=    16.591 | COMPLETED=    29.516 | DURATION=  12.925
+      Job   3: START=    31.526 | COMPLETED=    39.502 | DURATION=   7.976
+      Job  98: START=  1159.804 | COMPLETED=  1166.661 | DURATION=   6.857
+      Job  99: START=  1168.519 | COMPLETED=  1180.117 | DURATION=  11.598
+      Job 100: START=  1182.261 | COMPLETED=  1194.965 | DURATION=  12.703
+    [61/600] Replication 1/30 completed | Seed: 1974693585
+    [62/600] Replication 2/30 completed | Seed: 3416608426
+    [63/600] Replication 3/30 completed | Seed: 432829361
+    [64/600] Replication 4/30 completed | Seed: 1193461164
+    [65/600] Replication 5/30 completed | Seed: 673483196
+    [66/600] Replication 6/30 completed | Seed: 2735756074
+    [67/600] Replication 7/30 completed | Seed: 414829318
+    [68/600] Replication 8/30 completed | Seed: 2608655380
+    [69/600] Replication 9/30 completed | Seed: 1406249729
+    [70/600] Replication 10/30 completed | Seed: 2417616841
+    [71/600] Replication 11/30 completed | Seed: 844780721
+    [72/600] Replication 12/30 completed | Seed: 2860474974
+    [73/600] Replication 13/30 completed | Seed: 3222524114
+    [74/600] Replication 14/30 completed | Seed: 905373894
+    [75/600] Replication 15/30 completed | Seed: 4171588932
+    [76/600] Replication 16/30 completed | Seed: 3858788648
+    [77/600] Replication 17/30 completed | Seed: 957998210
+    [78/600] Replication 18/30 completed | Seed: 1689854537
+    [79/600] Replication 19/30 completed | Seed: 2306554703
+    [80/600] Replication 20/30 completed | Seed: 3439443576
+    [81/600] Replication 21/30 completed | Seed: 1600410617
+    [82/600] Replication 22/30 completed | Seed: 662577718
+    [83/600] Replication 23/30 completed | Seed: 2101191348
+    [84/600] Replication 24/30 completed | Seed: 1301267070
+    [85/600] Replication 25/30 completed | Seed: 3406909495
+    [86/600] Replication 26/30 completed | Seed: 2552050091
+    [87/600] Replication 27/30 completed | Seed: 3430397489
+    [88/600] Replication 28/30 completed | Seed: 3373159021
+    [89/600] Replication 29/30 completed | Seed: 4086867100
+    [90/600] Replication 30/30 completed | Seed: 875225657
+
+  Completed 30 independent replications for normal, n=100.
+    mu: True=10.000000 | Mean estimate=10.044629 | Bias=0.044629 | RMSE=0.208927
+    sigma: True=2.000000 | Mean estimate=1.987560 | Bias=-0.012440 | RMSE=0.102377
+
+  Sample size: 200
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 2516.617
+      Completed jobs: 200
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.966 | COMPLETED=     8.785 | DURATION=   6.820
+      Job   2: START=    11.727 | COMPLETED=    22.744 | DURATION=  11.016
+      Job   3: START=    24.552 | COMPLETED=    35.934 | DURATION=  11.382
+      Job 198: START=  2475.856 | COMPLETED=  2486.512 | DURATION=  10.656
+      Job 199: START=  2488.686 | COMPLETED=  2499.777 | DURATION=  11.091
+      Job 200: START=  2501.930 | COMPLETED=  2516.617 | DURATION=  14.687
+    [91/600] Replication 1/30 completed | Seed: 3595109826
+    [92/600] Replication 2/30 completed | Seed: 1616637862
+    [93/600] Replication 3/30 completed | Seed: 2543020913
+    [94/600] Replication 4/30 completed | Seed: 305992721
+    [95/600] Replication 5/30 completed | Seed: 16881299
+    [96/600] Replication 6/30 completed | Seed: 3928848954
+    [97/600] Replication 7/30 completed | Seed: 135624048
+    [98/600] Replication 8/30 completed | Seed: 4078060361
+    [99/600] Replication 9/30 completed | Seed: 212281386
+    [100/600] Replication 10/30 completed | Seed: 2490340297
+    [101/600] Replication 11/30 completed | Seed: 2660078285
+    [102/600] Replication 12/30 completed | Seed: 12552290
+    [103/600] Replication 13/30 completed | Seed: 1443253485
+    [104/600] Replication 14/30 completed | Seed: 848629997
+    [105/600] Replication 15/30 completed | Seed: 2025464545
+    [106/600] Replication 16/30 completed | Seed: 71292514
+    [107/600] Replication 17/30 completed | Seed: 3784457601
+    [108/600] Replication 18/30 completed | Seed: 1483066624
+    [109/600] Replication 19/30 completed | Seed: 3919447119
+    [110/600] Replication 20/30 completed | Seed: 412206736
+    [111/600] Replication 21/30 completed | Seed: 1849426780
+    [112/600] Replication 22/30 completed | Seed: 1888699221
+    [113/600] Replication 23/30 completed | Seed: 1116158131
+    [114/600] Replication 24/30 completed | Seed: 525930371
+    [115/600] Replication 25/30 completed | Seed: 1818583423
+    [116/600] Replication 26/30 completed | Seed: 4245777133
+    [117/600] Replication 27/30 completed | Seed: 3809906373
+    [118/600] Replication 28/30 completed | Seed: 4039247897
+    [119/600] Replication 29/30 completed | Seed: 1752625335
+    [120/600] Replication 30/30 completed | Seed: 3409419885
+
+  Completed 30 independent replications for normal, n=200.
+    mu: True=10.000000 | Mean estimate=9.976948 | Bias=-0.023052 | RMSE=0.164901
+    sigma: True=2.000000 | Mean estimate=1.991896 | Bias=-0.008104 | RMSE=0.137636
+
+
+DISTRIBUTION: LOGNORMAL
+True parameters: {'shape': 0.3, 'loc': 0.0, 'scale': 10.0}
+
+  Sample size: 20
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 262.394
+      Completed jobs: 20
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.359 | COMPLETED=     8.810 | DURATION=   6.451
+      Job   2: START=    11.817 | COMPLETED=    27.106 | DURATION=  15.289
+      Job   3: START=    29.737 | COMPLETED=    41.922 | DURATION=  12.185
+      Job  18: START=   233.539 | COMPLETED=   243.556 | DURATION=  10.017
+      Job  19: START=   246.796 | COMPLETED=   252.657 | DURATION=   5.860
+      Job  20: START=   255.183 | COMPLETED=   262.394 | DURATION=   7.212
+    [121/600] Replication 1/30 completed | Seed: 3202959875
+    [122/600] Replication 2/30 completed | Seed: 2899586793
+    [123/600] Replication 3/30 completed | Seed: 300006062
+    [124/600] Replication 4/30 completed | Seed: 3855150110
+    [125/600] Replication 5/30 completed | Seed: 2137131272
+    [126/600] Replication 6/30 completed | Seed: 3815272154
+    [127/600] Replication 7/30 completed | Seed: 691145091
+    [128/600] Replication 8/30 completed | Seed: 1393845695
+    [129/600] Replication 9/30 completed | Seed: 3619280013
+    [130/600] Replication 10/30 completed | Seed: 2440355636
+    [131/600] Replication 11/30 completed | Seed: 1078046466
+    [132/600] Replication 12/30 completed | Seed: 2415125908
+    [133/600] Replication 13/30 completed | Seed: 513153312
+    [134/600] Replication 14/30 completed | Seed: 583832950
+    [135/600] Replication 15/30 completed | Seed: 684880484
+    [136/600] Replication 16/30 completed | Seed: 4068234222
+    [137/600] Replication 17/30 completed | Seed: 1775451239
+    [138/600] Replication 18/30 completed | Seed: 2220981305
+    [139/600] Replication 19/30 completed | Seed: 2772356634
+    [140/600] Replication 20/30 completed | Seed: 2645848693
+    [141/600] Replication 21/30 completed | Seed: 2118590478
+    [142/600] Replication 22/30 completed | Seed: 3683126646
+    [143/600] Replication 23/30 completed | Seed: 4004573229
+    [144/600] Replication 24/30 completed | Seed: 2848949687
+    [145/600] Replication 25/30 completed | Seed: 2731358510
+    [146/600] Replication 26/30 completed | Seed: 2442048033
+    [147/600] Replication 27/30 completed | Seed: 3827398773
+    [148/600] Replication 28/30 completed | Seed: 770232705
+    [149/600] Replication 29/30 completed | Seed: 3241126061
+    [150/600] Replication 30/30 completed | Seed: 1805805910
+
+  Completed 30 independent replications for lognormal, n=20.
+    shape: True=0.300000 | Mean estimate=0.287937 | Bias=-0.012063 | RMSE=0.042676
+    scale: True=10.000000 | Mean estimate=9.937817 | Bias=-0.062183 | RMSE=0.699034
+
+  Sample size: 50
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 646.358
+      Completed jobs: 50
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.754 | COMPLETED=    15.175 | DURATION=  12.420
+      Job   2: START=    17.981 | COMPLETED=    29.104 | DURATION=  11.123
+      Job   3: START=    32.391 | COMPLETED=    41.679 | DURATION=   9.289
+      Job  48: START=   606.209 | COMPLETED=   615.273 | DURATION=   9.064
+      Job  49: START=   618.201 | COMPLETED=   628.730 | DURATION=  10.529
+      Job  50: START=   631.212 | COMPLETED=   646.358 | DURATION=  15.146
+    [151/600] Replication 1/30 completed | Seed: 3723336977
+    [152/600] Replication 2/30 completed | Seed: 2911071554
+    [153/600] Replication 3/30 completed | Seed: 3030414055
+    [154/600] Replication 4/30 completed | Seed: 1512587313
+    [155/600] Replication 5/30 completed | Seed: 2037587916
+    [156/600] Replication 6/30 completed | Seed: 891912213
+    [157/600] Replication 7/30 completed | Seed: 2482243999
+    [158/600] Replication 8/30 completed | Seed: 2330374615
+    [159/600] Replication 9/30 completed | Seed: 4061068547
+    [160/600] Replication 10/30 completed | Seed: 3152617345
+    [161/600] Replication 11/30 completed | Seed: 495032567
+    [162/600] Replication 12/30 completed | Seed: 1271508084
+    [163/600] Replication 13/30 completed | Seed: 1871693943
+    [164/600] Replication 14/30 completed | Seed: 1531370926
+    [165/600] Replication 15/30 completed | Seed: 969752999
+    [166/600] Replication 16/30 completed | Seed: 323032617
+    [167/600] Replication 17/30 completed | Seed: 3561495677
+    [168/600] Replication 18/30 completed | Seed: 2760324694
+    [169/600] Replication 19/30 completed | Seed: 244021194
+    [170/600] Replication 20/30 completed | Seed: 4270057825
+    [171/600] Replication 21/30 completed | Seed: 3570158218
+    [172/600] Replication 22/30 completed | Seed: 3472780373
+    [173/600] Replication 23/30 completed | Seed: 607066598
+    [174/600] Replication 24/30 completed | Seed: 1096020524
+    [175/600] Replication 25/30 completed | Seed: 3954228537
+    [176/600] Replication 26/30 completed | Seed: 1070342677
+    [177/600] Replication 27/30 completed | Seed: 2008211363
+    [178/600] Replication 28/30 completed | Seed: 2985973613
+    [179/600] Replication 29/30 completed | Seed: 2504381544
+    [180/600] Replication 30/30 completed | Seed: 3210730196
+
+  Completed 30 independent replications for lognormal, n=50.
+    shape: True=0.300000 | Mean estimate=0.298502 | Bias=-0.001498 | RMSE=0.029953
+    scale: True=10.000000 | Mean estimate=9.976561 | Bias=-0.023439 | RMSE=0.432601
+
+  Sample size: 100
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 1202.736
+      Completed jobs: 100
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.624 | COMPLETED=    13.163 | DURATION=  11.540
+      Job   2: START=    14.276 | COMPLETED=    23.802 | DURATION=   9.526
+      Job   3: START=    24.657 | COMPLETED=    46.788 | DURATION=  22.131
+      Job  98: START=  1176.425 | COMPLETED=  1185.267 | DURATION=   8.841
+      Job  99: START=  1186.764 | COMPLETED=  1192.855 | DURATION=   6.092
+      Job 100: START=  1194.156 | COMPLETED=  1202.736 | DURATION=   8.580
+    [181/600] Replication 1/30 completed | Seed: 4116893276
+    [182/600] Replication 2/30 completed | Seed: 977798292
+    [183/600] Replication 3/30 completed | Seed: 1782966810
+    [184/600] Replication 4/30 completed | Seed: 1192173624
+    [185/600] Replication 5/30 completed | Seed: 1822388432
+    [186/600] Replication 6/30 completed | Seed: 737294245
+    [187/600] Replication 7/30 completed | Seed: 1898506539
+    [188/600] Replication 8/30 completed | Seed: 2603538993
+    [189/600] Replication 9/30 completed | Seed: 4024136278
+    [190/600] Replication 10/30 completed | Seed: 2647090227
+    [191/600] Replication 11/30 completed | Seed: 372958175
+    [192/600] Replication 12/30 completed | Seed: 2049005104
+    [193/600] Replication 13/30 completed | Seed: 430983146
+    [194/600] Replication 14/30 completed | Seed: 2282823699
+    [195/600] Replication 15/30 completed | Seed: 3868421672
+    [196/600] Replication 16/30 completed | Seed: 3692026915
+    [197/600] Replication 17/30 completed | Seed: 3660497298
+    [198/600] Replication 18/30 completed | Seed: 935144654
+    [199/600] Replication 19/30 completed | Seed: 2339285531
+    [200/600] Replication 20/30 completed | Seed: 4228357511
+    [201/600] Replication 21/30 completed | Seed: 1276519147
+    [202/600] Replication 22/30 completed | Seed: 4154568055
+    [203/600] Replication 23/30 completed | Seed: 873101025
+    [204/600] Replication 24/30 completed | Seed: 3823360836
+    [205/600] Replication 25/30 completed | Seed: 3677415754
+    [206/600] Replication 26/30 completed | Seed: 4201009536
+    [207/600] Replication 27/30 completed | Seed: 3706011033
+    [208/600] Replication 28/30 completed | Seed: 2869717366
+    [209/600] Replication 29/30 completed | Seed: 524604399
+    [210/600] Replication 30/30 completed | Seed: 3173007927
+
+  Completed 30 independent replications for lognormal, n=100.
+    shape: True=0.300000 | Mean estimate=0.302620 | Bias=0.002620 | RMSE=0.019683
+    scale: True=10.000000 | Mean estimate=10.041855 | Bias=0.041855 | RMSE=0.256408
+
+  Sample size: 200
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 2437.111
+      Completed jobs: 200
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.624 | COMPLETED=    14.003 | DURATION=  12.379
+      Job   2: START=    15.667 | COMPLETED=    35.502 | DURATION=  19.835
+      Job   3: START=    37.280 | COMPLETED=    48.586 | DURATION=  11.305
+      Job 198: START=  2404.187 | COMPLETED=  2413.884 | DURATION=   9.697
+      Job 199: START=  2415.625 | COMPLETED=  2424.702 | DURATION=   9.077
+      Job 200: START=  2426.377 | COMPLETED=  2437.111 | DURATION=  10.734
+    [211/600] Replication 1/30 completed | Seed: 3439885144
+    [212/600] Replication 2/30 completed | Seed: 2627454482
+    [213/600] Replication 3/30 completed | Seed: 3054419533
+    [214/600] Replication 4/30 completed | Seed: 4098732718
+    [215/600] Replication 5/30 completed | Seed: 1098428273
+    [216/600] Replication 6/30 completed | Seed: 2033363105
+    [217/600] Replication 7/30 completed | Seed: 798519055
+    [218/600] Replication 8/30 completed | Seed: 3304975341
+    [219/600] Replication 9/30 completed | Seed: 3555159709
+    [220/600] Replication 10/30 completed | Seed: 3880013794
+    [221/600] Replication 11/30 completed | Seed: 3107616579
+    [222/600] Replication 12/30 completed | Seed: 1465812364
+    [223/600] Replication 13/30 completed | Seed: 379722322
+    [224/600] Replication 14/30 completed | Seed: 858995410
+    [225/600] Replication 15/30 completed | Seed: 2886000099
+    [226/600] Replication 16/30 completed | Seed: 2574216580
+    [227/600] Replication 17/30 completed | Seed: 1675423739
+    [228/600] Replication 18/30 completed | Seed: 1542907470
+    [229/600] Replication 19/30 completed | Seed: 2797778769
+    [230/600] Replication 20/30 completed | Seed: 4258342061
+    [231/600] Replication 21/30 completed | Seed: 1477492599
+    [232/600] Replication 22/30 completed | Seed: 829052647
+    [233/600] Replication 23/30 completed | Seed: 2498757529
+    [234/600] Replication 24/30 completed | Seed: 2679334446
+    [235/600] Replication 25/30 completed | Seed: 685416923
+    [236/600] Replication 26/30 completed | Seed: 2651838017
+    [237/600] Replication 27/30 completed | Seed: 1744687917
+    [238/600] Replication 28/30 completed | Seed: 3458852519
+    [239/600] Replication 29/30 completed | Seed: 542197042
+    [240/600] Replication 30/30 completed | Seed: 2094933457
+
+  Completed 30 independent replications for lognormal, n=200.
+    shape: True=0.300000 | Mean estimate=0.300362 | Bias=0.000362 | RMSE=0.011761
+    scale: True=10.000000 | Mean estimate=10.017696 | Bias=0.017696 | RMSE=0.192319
+
+
+DISTRIBUTION: GAMMA
+True parameters: {'shape': 4.0, 'loc': 0.0, 'scale': 2.5}
+
+  Sample size: 20
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 235.392
+      Completed jobs: 20
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.247 | COMPLETED=     7.783 | DURATION=   5.536
+      Job   2: START=     9.916 | COMPLETED=    17.154 | DURATION=   7.238
+      Job   3: START=    19.706 | COMPLETED=    29.751 | DURATION=  10.046
+      Job  18: START=   216.547 | COMPLETED=   221.186 | DURATION=   4.639
+      Job  19: START=   223.672 | COMPLETED=   228.889 | DURATION=   5.217
+      Job  20: START=   230.965 | COMPLETED=   235.392 | DURATION=   4.427
+    [241/600] Replication 1/30 completed | Seed: 2702914027
+    [242/600] Replication 2/30 completed | Seed: 2515596986
+    [243/600] Replication 3/30 completed | Seed: 304074900
+    [244/600] Replication 4/30 completed | Seed: 1092689228
+    [245/600] Replication 5/30 completed | Seed: 2785855064
+    [246/600] Replication 6/30 completed | Seed: 4251712021
+    [247/600] Replication 7/30 completed | Seed: 3614169542
+    [248/600] Replication 8/30 completed | Seed: 461505064
+    [249/600] Replication 9/30 completed | Seed: 143065910
+    [250/600] Replication 10/30 completed | Seed: 402627867
+    [251/600] Replication 11/30 completed | Seed: 474613205
+    [252/600] Replication 12/30 completed | Seed: 1421193702
+    [253/600] Replication 13/30 completed | Seed: 1071966802
+    [254/600] Replication 14/30 completed | Seed: 1953167004
+    [255/600] Replication 15/30 completed | Seed: 3806876457
+    [256/600] Replication 16/30 completed | Seed: 1363624405
+    [257/600] Replication 17/30 completed | Seed: 4066262431
+    [258/600] Replication 18/30 completed | Seed: 828498207
+    [259/600] Replication 19/30 completed | Seed: 4207167421
+    [260/600] Replication 20/30 completed | Seed: 1675167400
+    [261/600] Replication 21/30 completed | Seed: 1188447800
+    [262/600] Replication 22/30 completed | Seed: 2093930970
+    [263/600] Replication 23/30 completed | Seed: 3152967940
+    [264/600] Replication 24/30 completed | Seed: 57711557
+    [265/600] Replication 25/30 completed | Seed: 2567193337
+    [266/600] Replication 26/30 completed | Seed: 1219280587
+    [267/600] Replication 27/30 completed | Seed: 789676302
+    [268/600] Replication 28/30 completed | Seed: 1319050315
+    [269/600] Replication 29/30 completed | Seed: 1587154771
+    [270/600] Replication 30/30 completed | Seed: 998269328
+
+  Completed 30 independent replications for gamma, n=20.
+    shape: True=4.000000 | Mean estimate=4.299222 | Bias=0.299222 | RMSE=0.933047
+    scale: True=2.500000 | Mean estimate=2.431101 | Bias=-0.068899 | RMSE=0.535302
+
+  Sample size: 50
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 693.674
+      Completed jobs: 50
+      System A event durations match System B extracted durations.
+      Job   1: START=     3.315 | COMPLETED=    12.581 | DURATION=   9.266
+      Job   2: START=    15.681 | COMPLETED=    21.292 | DURATION=   5.611
+      Job   3: START=    24.070 | COMPLETED=    31.195 | DURATION=   7.125
+      Job  48: START=   659.458 | COMPLETED=   673.772 | DURATION=  14.313
+      Job  49: START=   677.091 | COMPLETED=   684.122 | DURATION=   7.031
+      Job  50: START=   687.590 | COMPLETED=   693.674 | DURATION=   6.084
+    [271/600] Replication 1/30 completed | Seed: 4244874577
+    [272/600] Replication 2/30 completed | Seed: 2234833015
+    [273/600] Replication 3/30 completed | Seed: 1653272817
+    [274/600] Replication 4/30 completed | Seed: 1409906007
+    [275/600] Replication 5/30 completed | Seed: 3471493976
+    [276/600] Replication 6/30 completed | Seed: 3390275906
+    [277/600] Replication 7/30 completed | Seed: 2124459315
+    [278/600] Replication 8/30 completed | Seed: 2615558298
+    [279/600] Replication 9/30 completed | Seed: 3809847117
+    [280/600] Replication 10/30 completed | Seed: 4248317253
+    [281/600] Replication 11/30 completed | Seed: 2980007711
+    [282/600] Replication 12/30 completed | Seed: 3485380524
+    [283/600] Replication 13/30 completed | Seed: 2253068724
+    [284/600] Replication 14/30 completed | Seed: 2671865760
+    [285/600] Replication 15/30 completed | Seed: 3882568593
+    [286/600] Replication 16/30 completed | Seed: 3492470515
+    [287/600] Replication 17/30 completed | Seed: 1543097206
+    [288/600] Replication 18/30 completed | Seed: 592996664
+    [289/600] Replication 19/30 completed | Seed: 2828581789
+    [290/600] Replication 20/30 completed | Seed: 91419706
+    [291/600] Replication 21/30 completed | Seed: 4100869484
+    [292/600] Replication 22/30 completed | Seed: 1434443793
+    [293/600] Replication 23/30 completed | Seed: 3188971049
+    [294/600] Replication 24/30 completed | Seed: 2689106613
+    [295/600] Replication 25/30 completed | Seed: 11558721
+    [296/600] Replication 26/30 completed | Seed: 3769815495
+    [297/600] Replication 27/30 completed | Seed: 2489752220
+    [298/600] Replication 28/30 completed | Seed: 1987833549
+    [299/600] Replication 29/30 completed | Seed: 1347026131
+    [300/600] Replication 30/30 completed | Seed: 3680463857
+
+  Completed 30 independent replications for gamma, n=50.
+    shape: True=4.000000 | Mean estimate=4.579211 | Bias=0.579211 | RMSE=1.014390
+    scale: True=2.500000 | Mean estimate=2.306762 | Bias=-0.193238 | RMSE=0.495890
+
+  Sample size: 100
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 1201.420
+      Completed jobs: 100
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.910 | COMPLETED=    16.866 | DURATION=  14.956
+      Job   2: START=    18.210 | COMPLETED=    22.794 | DURATION=   4.584
+      Job   3: START=    24.720 | COMPLETED=    36.491 | DURATION=  11.771
+      Job  98: START=  1166.192 | COMPLETED=  1173.887 | DURATION=   7.696
+      Job  99: START=  1175.526 | COMPLETED=  1189.392 | DURATION=  13.865
+      Job 100: START=  1191.574 | COMPLETED=  1201.420 | DURATION=   9.846
+    [301/600] Replication 1/30 completed | Seed: 1672972399
+    [302/600] Replication 2/30 completed | Seed: 3000150032
+    [303/600] Replication 3/30 completed | Seed: 1602424549
+    [304/600] Replication 4/30 completed | Seed: 4037332484
+    [305/600] Replication 5/30 completed | Seed: 800843112
+    [306/600] Replication 6/30 completed | Seed: 3060810868
+    [307/600] Replication 7/30 completed | Seed: 2466100654
+    [308/600] Replication 8/30 completed | Seed: 2838935070
+    [309/600] Replication 9/30 completed | Seed: 2109098377
+    [310/600] Replication 10/30 completed | Seed: 1920387216
+    [311/600] Replication 11/30 completed | Seed: 2086711587
+    [312/600] Replication 12/30 completed | Seed: 2847882874
+    [313/600] Replication 13/30 completed | Seed: 1343586515
+    [314/600] Replication 14/30 completed | Seed: 2870864682
+    [315/600] Replication 15/30 completed | Seed: 2890430194
+    [316/600] Replication 16/30 completed | Seed: 4106520166
+    [317/600] Replication 17/30 completed | Seed: 4148641681
+    [318/600] Replication 18/30 completed | Seed: 1750591730
+    [319/600] Replication 19/30 completed | Seed: 2640170225
+    [320/600] Replication 20/30 completed | Seed: 25758321
+    [321/600] Replication 21/30 completed | Seed: 3083167444
+    [322/600] Replication 22/30 completed | Seed: 2123521630
+    [323/600] Replication 23/30 completed | Seed: 864111923
+    [324/600] Replication 24/30 completed | Seed: 2375562865
+    [325/600] Replication 25/30 completed | Seed: 3278925394
+    [326/600] Replication 26/30 completed | Seed: 1249886907
+    [327/600] Replication 27/30 completed | Seed: 3579746121
+    [328/600] Replication 28/30 completed | Seed: 1253129340
+    [329/600] Replication 29/30 completed | Seed: 1304661983
+    [330/600] Replication 30/30 completed | Seed: 1070334357
+
+  Completed 30 independent replications for gamma, n=100.
+    shape: True=4.000000 | Mean estimate=4.067459 | Bias=0.067459 | RMSE=0.531246
+    scale: True=2.500000 | Mean estimate=2.530438 | Bias=0.030438 | RMSE=0.365082
+
+  Sample size: 200
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 2354.376
+      Completed jobs: 200
+      System A event durations match System B extracted durations.
+      Job   1: START=     0.827 | COMPLETED=    12.897 | DURATION=  12.070
+      Job   2: START=    14.435 | COMPLETED=    18.022 | DURATION=   3.588
+      Job   3: START=    19.346 | COMPLETED=    27.327 | DURATION=   7.981
+      Job 198: START=  2298.104 | COMPLETED=  2317.949 | DURATION=  19.845
+      Job 199: START=  2319.867 | COMPLETED=  2341.269 | DURATION=  21.402
+      Job 200: START=  2342.784 | COMPLETED=  2354.376 | DURATION=  11.593
+    [331/600] Replication 1/30 completed | Seed: 4208450071
+    [332/600] Replication 2/30 completed | Seed: 1850971628
+    [333/600] Replication 3/30 completed | Seed: 797540355
+    [334/600] Replication 4/30 completed | Seed: 3253796488
+    [335/600] Replication 5/30 completed | Seed: 670636213
+    [336/600] Replication 6/30 completed | Seed: 893024931
+    [337/600] Replication 7/30 completed | Seed: 3644863401
+    [338/600] Replication 8/30 completed | Seed: 298647916
+    [339/600] Replication 9/30 completed | Seed: 3017672058
+    [340/600] Replication 10/30 completed | Seed: 106526822
+    [341/600] Replication 11/30 completed | Seed: 699327897
+    [342/600] Replication 12/30 completed | Seed: 812121136
+    [343/600] Replication 13/30 completed | Seed: 3075806197
+    [344/600] Replication 14/30 completed | Seed: 1131524367
+    [345/600] Replication 15/30 completed | Seed: 3640219177
+    [346/600] Replication 16/30 completed | Seed: 3202935040
+    [347/600] Replication 17/30 completed | Seed: 595048974
+    [348/600] Replication 18/30 completed | Seed: 4185242725
+    [349/600] Replication 19/30 completed | Seed: 875122437
+    [350/600] Replication 20/30 completed | Seed: 942121103
+    [351/600] Replication 21/30 completed | Seed: 2491142658
+    [352/600] Replication 22/30 completed | Seed: 1130773565
+    [353/600] Replication 23/30 completed | Seed: 1737566998
+    [354/600] Replication 24/30 completed | Seed: 3245027889
+    [355/600] Replication 25/30 completed | Seed: 2337705823
+    [356/600] Replication 26/30 completed | Seed: 4163525321
+    [357/600] Replication 27/30 completed | Seed: 2766823130
+    [358/600] Replication 28/30 completed | Seed: 3736507542
+    [359/600] Replication 29/30 completed | Seed: 2985598503
+    [360/600] Replication 30/30 completed | Seed: 3915129384
+
+  Completed 30 independent replications for gamma, n=200.
+    shape: True=4.000000 | Mean estimate=4.146438 | Bias=0.146438 | RMSE=0.457656
+    scale: True=2.500000 | Mean estimate=2.448278 | Bias=-0.051722 | RMSE=0.289410
+
+
+DISTRIBUTION: WEIBULL
+True parameters: {'shape': 2.0, 'loc': 0.0, 'scale': 12.0}
+
+  Sample size: 20
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 250.484
+      Completed jobs: 20
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.177 | COMPLETED=     8.294 | DURATION=   7.117
+      Job   2: START=     9.804 | COMPLETED=    26.668 | DURATION=  16.863
+      Job   3: START=    28.489 | COMPLETED=    36.565 | DURATION=   8.076
+      Job  18: START=   217.651 | COMPLETED=   221.963 | DURATION=   4.312
+      Job  19: START=   223.258 | COMPLETED=   240.225 | DURATION=  16.968
+      Job  20: START=   241.375 | COMPLETED=   250.484 | DURATION=   9.109
+    [361/600] Replication 1/30 completed | Seed: 554788590
+    [362/600] Replication 2/30 completed | Seed: 3079583579
+    [363/600] Replication 3/30 completed | Seed: 3210201814
+    [364/600] Replication 4/30 completed | Seed: 2017482939
+    [365/600] Replication 5/30 completed | Seed: 220867175
+    [366/600] Replication 6/30 completed | Seed: 1075455764
+    [367/600] Replication 7/30 completed | Seed: 2263362843
+    [368/600] Replication 8/30 completed | Seed: 1476017858
+    [369/600] Replication 9/30 completed | Seed: 2432008593
+    [370/600] Replication 10/30 completed | Seed: 2597460753
+    [371/600] Replication 11/30 completed | Seed: 3742226841
+    [372/600] Replication 12/30 completed | Seed: 600875125
+    [373/600] Replication 13/30 completed | Seed: 3437668946
+    [374/600] Replication 14/30 completed | Seed: 2008203249
+    [375/600] Replication 15/30 completed | Seed: 4141727844
+    [376/600] Replication 16/30 completed | Seed: 398574581
+    [377/600] Replication 17/30 completed | Seed: 3921531032
+    [378/600] Replication 18/30 completed | Seed: 3926364166
+    [379/600] Replication 19/30 completed | Seed: 1471720850
+    [380/600] Replication 20/30 completed | Seed: 3031565692
+    [381/600] Replication 21/30 completed | Seed: 129148787
+    [382/600] Replication 22/30 completed | Seed: 2428758905
+    [383/600] Replication 23/30 completed | Seed: 3916812535
+    [384/600] Replication 24/30 completed | Seed: 2995021613
+    [385/600] Replication 25/30 completed | Seed: 3312624968
+    [386/600] Replication 26/30 completed | Seed: 1350710199
+    [387/600] Replication 27/30 completed | Seed: 524381729
+    [388/600] Replication 28/30 completed | Seed: 1402617451
+    [389/600] Replication 29/30 completed | Seed: 2495981599
+    [390/600] Replication 30/30 completed | Seed: 2189781046
+
+  Completed 30 independent replications for weibull, n=20.
+    shape: True=2.000000 | Mean estimate=2.343129 | Bias=0.343129 | RMSE=0.566103
+    scale: True=12.000000 | Mean estimate=12.406004 | Bias=0.406004 | RMSE=1.412939
+
+  Sample size: 50
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 558.281
+      Completed jobs: 50
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.083 | COMPLETED=     6.189 | DURATION=   5.106
+      Job   2: START=     8.329 | COMPLETED=    12.913 | DURATION=   4.584
+      Job   3: START=    13.718 | COMPLETED=    34.489 | DURATION=  20.771
+      Job  48: START=   527.824 | COMPLETED=   534.582 | DURATION=   6.758
+      Job  49: START=   536.245 | COMPLETED=   545.427 | DURATION=   9.182
+      Job  50: START=   546.751 | COMPLETED=   558.281 | DURATION=  11.530
+    [391/600] Replication 1/30 completed | Seed: 3268650956
+    [392/600] Replication 2/30 completed | Seed: 240676658
+    [393/600] Replication 3/30 completed | Seed: 1973624852
+    [394/600] Replication 4/30 completed | Seed: 2988097378
+    [395/600] Replication 5/30 completed | Seed: 2991881411
+    [396/600] Replication 6/30 completed | Seed: 1379594426
+    [397/600] Replication 7/30 completed | Seed: 4171937396
+    [398/600] Replication 8/30 completed | Seed: 4276266186
+    [399/600] Replication 9/30 completed | Seed: 1093810517
+    [400/600] Replication 10/30 completed | Seed: 2382814584
+    [401/600] Replication 11/30 completed | Seed: 749287777
+    [402/600] Replication 12/30 completed | Seed: 2853754180
+    [403/600] Replication 13/30 completed | Seed: 3039235659
+    [404/600] Replication 14/30 completed | Seed: 3903250012
+    [405/600] Replication 15/30 completed | Seed: 867503668
+    [406/600] Replication 16/30 completed | Seed: 1947260321
+    [407/600] Replication 17/30 completed | Seed: 3449380223
+    [408/600] Replication 18/30 completed | Seed: 1477823890
+    [409/600] Replication 19/30 completed | Seed: 231293927
+    [410/600] Replication 20/30 completed | Seed: 4269724953
+    [411/600] Replication 21/30 completed | Seed: 577005622
+    [412/600] Replication 22/30 completed | Seed: 2830185489
+    [413/600] Replication 23/30 completed | Seed: 1540559708
+    [414/600] Replication 24/30 completed | Seed: 3854826978
+    [415/600] Replication 25/30 completed | Seed: 2838505459
+    [416/600] Replication 26/30 completed | Seed: 2603282852
+    [417/600] Replication 27/30 completed | Seed: 832698701
+    [418/600] Replication 28/30 completed | Seed: 3337484993
+    [419/600] Replication 29/30 completed | Seed: 3222719716
+    [420/600] Replication 30/30 completed | Seed: 4257710718
+
+  Completed 30 independent replications for weibull, n=50.
+    shape: True=2.000000 | Mean estimate=2.030306 | Bias=0.030306 | RMSE=0.191982
+    scale: True=12.000000 | Mean estimate=11.938989 | Bias=-0.061011 | RMSE=0.675628
+
+  Sample size: 100
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 1249.536
+      Completed jobs: 100
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.347 | COMPLETED=     9.683 | DURATION=   7.337
+      Job   2: START=    12.083 | COMPLETED=    25.753 | DURATION=  13.670
+      Job   3: START=    28.527 | COMPLETED=    40.215 | DURATION=  11.687
+      Job  98: START=  1222.371 | COMPLETED=  1234.930 | DURATION=  12.559
+      Job  99: START=  1237.944 | COMPLETED=  1240.969 | DURATION=   3.025
+      Job 100: START=  1243.406 | COMPLETED=  1249.536 | DURATION=   6.129
+    [421/600] Replication 1/30 completed | Seed: 3456545817
+    [422/600] Replication 2/30 completed | Seed: 2060869047
+    [423/600] Replication 3/30 completed | Seed: 4285217916
+    [424/600] Replication 4/30 completed | Seed: 2195526752
+    [425/600] Replication 5/30 completed | Seed: 1921665975
+    [426/600] Replication 6/30 completed | Seed: 1466961990
+    [427/600] Replication 7/30 completed | Seed: 384347489
+    [428/600] Replication 8/30 completed | Seed: 98217561
+    [429/600] Replication 9/30 completed | Seed: 3210807878
+    [430/600] Replication 10/30 completed | Seed: 1437235960
+    [431/600] Replication 11/30 completed | Seed: 4154791100
+    [432/600] Replication 12/30 completed | Seed: 2618425217
+    [433/600] Replication 13/30 completed | Seed: 3227599480
+    [434/600] Replication 14/30 completed | Seed: 2507287807
+    [435/600] Replication 15/30 completed | Seed: 97265694
+    [436/600] Replication 16/30 completed | Seed: 467464802
+    [437/600] Replication 17/30 completed | Seed: 3271283060
+    [438/600] Replication 18/30 completed | Seed: 4142778406
+    [439/600] Replication 19/30 completed | Seed: 1149208294
+    [440/600] Replication 20/30 completed | Seed: 2780171418
+    [441/600] Replication 21/30 completed | Seed: 3241855980
+    [442/600] Replication 22/30 completed | Seed: 2364498636
+    [443/600] Replication 23/30 completed | Seed: 379736716
+    [444/600] Replication 24/30 completed | Seed: 3696518854
+    [445/600] Replication 25/30 completed | Seed: 2577123401
+    [446/600] Replication 26/30 completed | Seed: 3836930812
+    [447/600] Replication 27/30 completed | Seed: 690814745
+    [448/600] Replication 28/30 completed | Seed: 3237690894
+    [449/600] Replication 29/30 completed | Seed: 2780844169
+    [450/600] Replication 30/30 completed | Seed: 343137743
+
+  Completed 30 independent replications for weibull, n=100.
+    shape: True=2.000000 | Mean estimate=2.061805 | Bias=0.061805 | RMSE=0.157603
+    scale: True=12.000000 | Mean estimate=11.887658 | Bias=-0.112342 | RMSE=0.589415
+
+  Sample size: 200
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 2531.502
+      Completed jobs: 200
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.487 | COMPLETED=    17.513 | DURATION=  16.026
+      Job   2: START=    19.049 | COMPLETED=    26.277 | DURATION=   7.228
+      Job   3: START=    27.698 | COMPLETED=    47.037 | DURATION=  19.339
+      Job 198: START=  2490.699 | COMPLETED=  2497.046 | DURATION=   6.347
+      Job 199: START=  2498.991 | COMPLETED=  2519.773 | DURATION=  20.782
+      Job 200: START=  2521.012 | COMPLETED=  2531.502 | DURATION=  10.490
+    [451/600] Replication 1/30 completed | Seed: 3075606927
+    [452/600] Replication 2/30 completed | Seed: 3786140037
+    [453/600] Replication 3/30 completed | Seed: 404952957
+    [454/600] Replication 4/30 completed | Seed: 2976752708
+    [455/600] Replication 5/30 completed | Seed: 3814835522
+    [456/600] Replication 6/30 completed | Seed: 394588751
+    [457/600] Replication 7/30 completed | Seed: 269203149
+    [458/600] Replication 8/30 completed | Seed: 1890878324
+    [459/600] Replication 9/30 completed | Seed: 3439075379
+    [460/600] Replication 10/30 completed | Seed: 2561355908
+    [461/600] Replication 11/30 completed | Seed: 608865241
+    [462/600] Replication 12/30 completed | Seed: 2614066685
+    [463/600] Replication 13/30 completed | Seed: 919198743
+    [464/600] Replication 14/30 completed | Seed: 825016739
+    [465/600] Replication 15/30 completed | Seed: 1165748641
+    [466/600] Replication 16/30 completed | Seed: 3881662401
+    [467/600] Replication 17/30 completed | Seed: 1811233900
+    [468/600] Replication 18/30 completed | Seed: 1286166572
+    [469/600] Replication 19/30 completed | Seed: 1959452090
+    [470/600] Replication 20/30 completed | Seed: 866405476
+    [471/600] Replication 21/30 completed | Seed: 680726287
+    [472/600] Replication 22/30 completed | Seed: 662253886
+    [473/600] Replication 23/30 completed | Seed: 812491845
+    [474/600] Replication 24/30 completed | Seed: 1218995655
+    [475/600] Replication 25/30 completed | Seed: 1625021050
+    [476/600] Replication 26/30 completed | Seed: 1383977665
+    [477/600] Replication 27/30 completed | Seed: 418201856
+    [478/600] Replication 28/30 completed | Seed: 2855240840
+    [479/600] Replication 29/30 completed | Seed: 2571051876
+    [480/600] Replication 30/30 completed | Seed: 1332830944
+
+  Completed 30 independent replications for weibull, n=200.
+    shape: True=2.000000 | Mean estimate=2.071714 | Bias=0.071714 | RMSE=0.122659
+    scale: True=12.000000 | Mean estimate=12.084975 | Bias=0.084975 | RMSE=0.479032
+
+
+DISTRIBUTION: EXPONENTIAL
+True parameters: {'loc': 0.0, 'scale': 10.0}
+
+  Sample size: 20
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 238.014
+      Completed jobs: 20
+      System A event durations match System B extracted durations.
+      Job   1: START=     3.387 | COMPLETED=     6.656 | DURATION=   3.269
+      Job   2: START=     9.993 | COMPLETED=    21.414 | DURATION=  11.421
+      Job   3: START=    24.648 | COMPLETED=    26.606 | DURATION=   1.958
+      Job  18: START=   209.735 | COMPLETED=   211.295 | DURATION=   1.561
+      Job  19: START=   214.507 | COMPLETED=   232.949 | DURATION=  18.442
+      Job  20: START=   236.306 | COMPLETED=   238.014 | DURATION=   1.708
+    [481/600] Replication 1/30 completed | Seed: 821859867
+    [482/600] Replication 2/30 completed | Seed: 3020081142
+    [483/600] Replication 3/30 completed | Seed: 347140121
+    [484/600] Replication 4/30 completed | Seed: 2981087874
+    [485/600] Replication 5/30 completed | Seed: 3679925609
+    [486/600] Replication 6/30 completed | Seed: 3758253782
+    [487/600] Replication 7/30 completed | Seed: 2999154593
+    [488/600] Replication 8/30 completed | Seed: 2407025324
+    [489/600] Replication 9/30 completed | Seed: 771218637
+    [490/600] Replication 10/30 completed | Seed: 3308654788
+    [491/600] Replication 11/30 completed | Seed: 2966367176
+    [492/600] Replication 12/30 completed | Seed: 1046267498
+    [493/600] Replication 13/30 completed | Seed: 3763141847
+    [494/600] Replication 14/30 completed | Seed: 627400588
+    [495/600] Replication 15/30 completed | Seed: 1178213522
+    [496/600] Replication 16/30 completed | Seed: 1196934109
+    [497/600] Replication 17/30 completed | Seed: 1056332583
+    [498/600] Replication 18/30 completed | Seed: 1618399099
+    [499/600] Replication 19/30 completed | Seed: 3035198568
+    [500/600] Replication 20/30 completed | Seed: 1223991321
+    [501/600] Replication 21/30 completed | Seed: 737958546
+    [502/600] Replication 22/30 completed | Seed: 1325710093
+    [503/600] Replication 23/30 completed | Seed: 4168667284
+    [504/600] Replication 24/30 completed | Seed: 3704657542
+    [505/600] Replication 25/30 completed | Seed: 1370927039
+    [506/600] Replication 26/30 completed | Seed: 2440338399
+    [507/600] Replication 27/30 completed | Seed: 421726678
+    [508/600] Replication 28/30 completed | Seed: 3689984965
+    [509/600] Replication 29/30 completed | Seed: 2044973356
+    [510/600] Replication 30/30 completed | Seed: 1543088951
+
+  Completed 30 independent replications for exponential, n=20.
+    scale: True=10.000000 | Mean estimate=10.075097 | Bias=0.075097 | RMSE=1.439358
+
+  Sample size: 50
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 715.375
+      Completed jobs: 50
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.403 | COMPLETED=    15.268 | DURATION=  12.865
+      Job   2: START=    17.179 | COMPLETED=    38.587 | DURATION=  21.408
+      Job   3: START=    39.969 | COMPLETED=    40.270 | DURATION=   0.300
+      Job  48: START=   661.235 | COMPLETED=   697.087 | DURATION=  35.852
+      Job  49: START=   698.883 | COMPLETED=   704.257 | DURATION=   5.375
+      Job  50: START=   706.194 | COMPLETED=   715.375 | DURATION=   9.181
+    [511/600] Replication 1/30 completed | Seed: 3264757952
+    [512/600] Replication 2/30 completed | Seed: 167216683
+    [513/600] Replication 3/30 completed | Seed: 1528689950
+    [514/600] Replication 4/30 completed | Seed: 1537329506
+    [515/600] Replication 5/30 completed | Seed: 487493602
+    [516/600] Replication 6/30 completed | Seed: 3219168482
+    [517/600] Replication 7/30 completed | Seed: 3346124616
+    [518/600] Replication 8/30 completed | Seed: 2916494610
+    [519/600] Replication 9/30 completed | Seed: 2790821755
+    [520/600] Replication 10/30 completed | Seed: 783970976
+    [521/600] Replication 11/30 completed | Seed: 2803805225
+    [522/600] Replication 12/30 completed | Seed: 930383010
+    [523/600] Replication 13/30 completed | Seed: 3718914051
+    [524/600] Replication 14/30 completed | Seed: 3220662654
+    [525/600] Replication 15/30 completed | Seed: 1247172092
+    [526/600] Replication 16/30 completed | Seed: 4023520142
+    [527/600] Replication 17/30 completed | Seed: 2104785417
+    [528/600] Replication 18/30 completed | Seed: 3458561344
+    [529/600] Replication 19/30 completed | Seed: 3738428636
+    [530/600] Replication 20/30 completed | Seed: 2688860820
+    [531/600] Replication 21/30 completed | Seed: 3957103612
+    [532/600] Replication 22/30 completed | Seed: 445044955
+    [533/600] Replication 23/30 completed | Seed: 3039947139
+    [534/600] Replication 24/30 completed | Seed: 595733796
+    [535/600] Replication 25/30 completed | Seed: 70351409
+    [536/600] Replication 26/30 completed | Seed: 1678881619
+    [537/600] Replication 27/30 completed | Seed: 2754787445
+    [538/600] Replication 28/30 completed | Seed: 2330791391
+    [539/600] Replication 29/30 completed | Seed: 2549449444
+    [540/600] Replication 30/30 completed | Seed: 526349263
+
+  Completed 30 independent replications for exponential, n=50.
+    scale: True=10.000000 | Mean estimate=10.174860 | Bias=0.174860 | RMSE=0.976029
+
+  Sample size: 100
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 1180.718
+      Completed jobs: 100
+      System A event durations match System B extracted durations.
+      Job   1: START=     1.355 | COMPLETED=    29.846 | DURATION=  28.491
+      Job   2: START=    32.036 | COMPLETED=    32.115 | DURATION=   0.079
+      Job   3: START=    33.817 | COMPLETED=    64.994 | DURATION=  31.177
+      Job  98: START=  1146.742 | COMPLETED=  1163.398 | DURATION=  16.655
+      Job  99: START=  1164.910 | COMPLETED=  1169.011 | DURATION=   4.102
+      Job 100: START=  1171.105 | COMPLETED=  1180.718 | DURATION=   9.613
+    [541/600] Replication 1/30 completed | Seed: 2608319342
+    [542/600] Replication 2/30 completed | Seed: 1892518425
+    [543/600] Replication 3/30 completed | Seed: 760765387
+    [544/600] Replication 4/30 completed | Seed: 3385809983
+    [545/600] Replication 5/30 completed | Seed: 2934344300
+    [546/600] Replication 6/30 completed | Seed: 2441455158
+    [547/600] Replication 7/30 completed | Seed: 3704396069
+    [548/600] Replication 8/30 completed | Seed: 3762571639
+    [549/600] Replication 9/30 completed | Seed: 301618889
+    [550/600] Replication 10/30 completed | Seed: 1428818818
+    [551/600] Replication 11/30 completed | Seed: 3050247252
+    [552/600] Replication 12/30 completed | Seed: 1878565976
+    [553/600] Replication 13/30 completed | Seed: 984191087
+    [554/600] Replication 14/30 completed | Seed: 3134117732
+    [555/600] Replication 15/30 completed | Seed: 1302787639
+    [556/600] Replication 16/30 completed | Seed: 593339315
+    [557/600] Replication 17/30 completed | Seed: 4182557223
+    [558/600] Replication 18/30 completed | Seed: 1030947039
+    [559/600] Replication 19/30 completed | Seed: 3383904432
+    [560/600] Replication 20/30 completed | Seed: 289083085
+    [561/600] Replication 21/30 completed | Seed: 833631913
+    [562/600] Replication 22/30 completed | Seed: 3548382968
+    [563/600] Replication 23/30 completed | Seed: 2496727926
+    [564/600] Replication 24/30 completed | Seed: 2652114095
+    [565/600] Replication 25/30 completed | Seed: 3762957540
+    [566/600] Replication 26/30 completed | Seed: 129949991
+    [567/600] Replication 27/30 completed | Seed: 1045363615
+    [568/600] Replication 28/30 completed | Seed: 1209116833
+    [569/600] Replication 29/30 completed | Seed: 884427763
+    [570/600] Replication 30/30 completed | Seed: 2123176963
+
+  Completed 30 independent replications for exponential, n=100.
+    scale: True=10.000000 | Mean estimate=10.029118 | Bias=0.029118 | RMSE=0.995126
+
+  Sample size: 200
+
+      EVENT TIMELINE VALIDATION
+      Simulation time: 0.000 -> 2739.709
+      Completed jobs: 200
+      System A event durations match System B extracted durations.
+      Job   1: START=     2.966 | COMPLETED=    61.092 | DURATION=  58.126
+      Job   2: START=    63.706 | COMPLETED=    78.733 | DURATION=  15.027
+      Job   3: START=    81.580 | COMPLETED=    84.161 | DURATION=   2.582
+      Job 198: START=  2667.143 | COMPLETED=  2684.655 | DURATION=  17.512
+      Job 199: START=  2688.085 | COMPLETED=  2698.950 | DURATION=  10.865
+      Job 200: START=  2701.856 | COMPLETED=  2739.709 | DURATION=  37.854
+    [571/600] Replication 1/30 completed | Seed: 3232448851
+    [572/600] Replication 2/30 completed | Seed: 2665836549
+    [573/600] Replication 3/30 completed | Seed: 3827995785
+    [574/600] Replication 4/30 completed | Seed: 3195346898
+    [575/600] Replication 5/30 completed | Seed: 3175345029
+    [576/600] Replication 6/30 completed | Seed: 3202478695
+    [577/600] Replication 7/30 completed | Seed: 183035386
+    [578/600] Replication 8/30 completed | Seed: 1564747046
+    [579/600] Replication 9/30 completed | Seed: 3327557322
+    [580/600] Replication 10/30 completed | Seed: 1691287136
+    [581/600] Replication 11/30 completed | Seed: 2696846636
+    [582/600] Replication 12/30 completed | Seed: 1566309401
+    [583/600] Replication 13/30 completed | Seed: 2531415005
+    [584/600] Replication 14/30 completed | Seed: 2754565121
+    [585/600] Replication 15/30 completed | Seed: 1293594067
+    [586/600] Replication 16/30 completed | Seed: 329009474
+    [587/600] Replication 17/30 completed | Seed: 1029485249
+    [588/600] Replication 18/30 completed | Seed: 3335980114
+    [589/600] Replication 19/30 completed | Seed: 2004305850
+    [590/600] Replication 20/30 completed | Seed: 3300884873
+    [591/600] Replication 21/30 completed | Seed: 1013539559
+    [592/600] Replication 22/30 completed | Seed: 602996414
+    [593/600] Replication 23/30 completed | Seed: 2294131187
+    [594/600] Replication 24/30 completed | Seed: 1286397345
+    [595/600] Replication 25/30 completed | Seed: 3922923200
+    [596/600] Replication 26/30 completed | Seed: 522322002
+    [597/600] Replication 27/30 completed | Seed: 522496394
+    [598/600] Replication 28/30 completed | Seed: 1903662342
+    [599/600] Replication 29/30 completed | Seed: 2214948583
+    [600/600] Replication 30/30 completed | Seed: 1892576734
+
+  Completed 30 independent replications for exponential, n=200.
+    scale: True=10.000000 | Mean estimate=9.933080 | Bias=-0.066920 | RMSE=0.710687
+
+======================================================================
+L1.2 EXPERIMENT EXECUTION COMPLETED
+======================================================================
+Completed replications: 600/600
+Total result records: 600
+======================================================================
+Saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL1_Final /experiments/L1/L1_2_parameter_estimation/results/baseline_comparison/raw/mle_mom_raw.csv
+Saved: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL1_Final /experiments/L1/L1_2_parameter_estimation/results/baseline_comparison/aggregated/mle_mom_aggregated.csv
+
+======================================================================
+BASELINE COMPARISON COMPLETED
+======================================================================
+Simulation replications: 600
+Expected replications: 600
+Raw results: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL1_Final /experiments/L1/L1_2_parameter_estimation/results/baseline_comparison/raw/mle_mom_raw.csv
+Aggregated results: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL1_Final /experiments/L1/L1_2_parameter_estimation/results/baseline_comparison/aggregated/mle_mom_aggregated.csv
+Plots: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL1_Final /experiments/L1/L1_2_parameter_estimation/results/baseline_comparison/plots
+
+Paired RMSE comparison:
+normal       mu       n= 20 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       sigma    n= 20 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       mu       n= 50 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       sigma    n= 50 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       mu       n=100 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       sigma    n=100 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       mu       n=200 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+normal       sigma    n=200 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+lognormal    shape    n= 20 | RMSE(MLE)-RMSE(MoM)=-0.002732 | 95% bootstrap CI=[-0.007523, 0.002704]
+lognormal    scale    n= 20 | RMSE(MLE)-RMSE(MoM)=0.013388 | 95% bootstrap CI=[-0.005431, 0.034883]
+lognormal    shape    n= 50 | RMSE(MLE)-RMSE(MoM)=-0.000659 | 95% bootstrap CI=[-0.005791, 0.005702]
+lognormal    scale    n= 50 | RMSE(MLE)-RMSE(MoM)=-0.005273 | 95% bootstrap CI=[-0.019188, 0.006149]
+lognormal    shape    n=100 | RMSE(MLE)-RMSE(MoM)=-0.002835 | 95% bootstrap CI=[-0.008236, 0.002564]
+lognormal    scale    n=100 | RMSE(MLE)-RMSE(MoM)=-0.000967 | 95% bootstrap CI=[-0.011054, 0.011113]
+lognormal    shape    n=200 | RMSE(MLE)-RMSE(MoM)=-0.001751 | 95% bootstrap CI=[-0.003760, 0.000212]
+lognormal    scale    n=200 | RMSE(MLE)-RMSE(MoM)=-0.000857 | 95% bootstrap CI=[-0.005757, 0.004262]
+gamma        shape    n= 20 | RMSE(MLE)-RMSE(MoM)=-0.319850 | 95% bootstrap CI=[-0.507598, -0.126782]
+gamma        scale    n= 20 | RMSE(MLE)-RMSE(MoM)=-0.211626 | 95% bootstrap CI=[-0.354516, -0.073854]
+gamma        shape    n= 50 | RMSE(MLE)-RMSE(MoM)=-0.328424 | 95% bootstrap CI=[-0.568996, -0.080551]
+gamma        scale    n= 50 | RMSE(MLE)-RMSE(MoM)=-0.142979 | 95% bootstrap CI=[-0.250234, -0.041625]
+gamma        shape    n=100 | RMSE(MLE)-RMSE(MoM)=0.018939 | 95% bootstrap CI=[-0.065525, 0.095494]
+gamma        scale    n=100 | RMSE(MLE)-RMSE(MoM)=0.027233 | 95% bootstrap CI=[-0.024836, 0.069752]
+gamma        shape    n=200 | RMSE(MLE)-RMSE(MoM)=-0.063006 | 95% bootstrap CI=[-0.124975, 0.003449]
+gamma        scale    n=200 | RMSE(MLE)-RMSE(MoM)=-0.021000 | 95% bootstrap CI=[-0.055264, 0.011950]
+weibull      shape    n= 20 | RMSE(MLE)-RMSE(MoM)=0.018693 | 95% bootstrap CI=[-0.000854, 0.036869]
+weibull      scale    n= 20 | RMSE(MLE)-RMSE(MoM)=-0.018721 | 95% bootstrap CI=[-0.043097, 0.007235]
+weibull      shape    n= 50 | RMSE(MLE)-RMSE(MoM)=-0.001659 | 95% bootstrap CI=[-0.018242, 0.011196]
+weibull      scale    n= 50 | RMSE(MLE)-RMSE(MoM)=-0.005935 | 95% bootstrap CI=[-0.031737, 0.019417]
+weibull      shape    n=100 | RMSE(MLE)-RMSE(MoM)=-0.002868 | 95% bootstrap CI=[-0.007461, 0.002636]
+weibull      scale    n=100 | RMSE(MLE)-RMSE(MoM)=-0.004553 | 95% bootstrap CI=[-0.012927, 0.003756]
+weibull      shape    n=200 | RMSE(MLE)-RMSE(MoM)=0.002454 | 95% bootstrap CI=[-0.003986, 0.008425]
+weibull      scale    n=200 | RMSE(MLE)-RMSE(MoM)=-0.003135 | 95% bootstrap CI=[-0.010426, 0.003116]
+exponential  scale    n= 20 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+exponential  scale    n= 50 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+exponential  scale    n=100 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]
+exponential  scale    n=200 | RMSE(MLE)-RMSE(MoM)=0.000000 | 95% bootstrap CI=[0.000000, 0.000000]

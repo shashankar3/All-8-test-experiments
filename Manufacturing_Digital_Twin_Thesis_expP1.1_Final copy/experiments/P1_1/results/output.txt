@@ -1,0 +1,2045 @@
+========================================================================
+P1.1 — ROLLING VS OPEN-LOOP PREDICTION
+========================================================================
+Started logging to: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/results/output.txt
+
+Loading experiment dependencies...
+Dependencies loaded successfully.
+
+========================================================================
+P1_1_Rolling_vs_Open_Loop
+========================================================================
+Run mode: main
+Configured replications: 20
+Replications in this invocation: 1–20
+Scenarios: 3
+Training levels: (20, 50, 100)
+Evaluation transitions per configuration: 100
+Approaches: ('rolling', 'open_loop')
+Maximum configurations in this invocation: 360
+System A streams are paired across approaches and training levels.
+System A and Digital Twin prediction RNG streams are independent.
+Drift detection and adaptation remain disabled.
+
+
+========================================================================
+SCENARIO: low_variability
+========================================================================
+Low-variability operating scenario with a lower configured failure-check probability and gradual processing-time drift. One or more scenario parameters were explicitly overridden for this configuration.
+
+Replication 1/20: generating System A stream
+Generated 410 events and 200 transition events.
+  [1/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 2.2176284427431217
+    Prediction failures: 0
+  [2/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 63.915079037659034
+    Prediction failures: 0
+  [3/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.89
+    Timing MAE: 2.32241993819354
+    Prediction failures: 0
+  [4/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 84.77487149155856
+    Prediction failures: 0
+  [5/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 1.8826461411204258
+    Prediction failures: 0
+  [6/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 28.309391221476133
+    Prediction failures: 0
+
+Replication 2/20: generating System A stream
+Generated 432 events and 200 transition events.
+  [7/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9444444444444444
+    Timing MAE: 2.346417359577781
+    Prediction failures: 20
+  [8/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 53.100053186254954
+    Prediction failures: 0
+  [9/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 2.347809071079017
+    Prediction failures: 0
+  [10/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 115.59407296124907
+    Prediction failures: 0
+  [11/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 1.9911133857024816
+    Prediction failures: 0
+  [12/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.89
+    Timing MAE: 42.230550023636376
+    Prediction failures: 0
+
+Replication 3/20: generating System A stream
+Generated 418 events and 200 transition events.
+  [13/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 1.7738891771837557
+    Prediction failures: 0
+  [14/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 76.00465177334203
+    Prediction failures: 0
+  [15/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 1.6611824142847793
+    Prediction failures: 0
+  [16/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 57.41556842148872
+    Prediction failures: 0
+  [17/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 1.6689814429758547
+    Prediction failures: 0
+  [18/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 47.004570458256005
+    Prediction failures: 0
+
+Replication 4/20: generating System A stream
+Generated 426 events and 200 transition events.
+  [19/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 2.6349396009647967
+    Prediction failures: 0
+  [20/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 104.7791429426545
+    Prediction failures: 0
+  [21/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.93
+    Timing MAE: 2.7149595722172304
+    Prediction failures: 0
+  [22/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 82.07934437534294
+    Prediction failures: 0
+  [23/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 2.3203610313107923
+    Prediction failures: 0
+  [24/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 62.98176917222669
+    Prediction failures: 0
+
+Replication 5/20: generating System A stream
+Generated 422 events and 200 transition events.
+  [25/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.87
+    Timing MAE: 1.5421972707605882
+    Prediction failures: 0
+  [26/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 31.41783619035981
+    Prediction failures: 0
+  [27/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 1.675314500001076
+    Prediction failures: 0
+  [28/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 55.37290125207274
+    Prediction failures: 0
+  [29/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.93
+    Timing MAE: 2.1932733067411947
+    Prediction failures: 0
+  [30/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 47.26271704748284
+    Prediction failures: 0
+
+Replication 6/20: generating System A stream
+Generated 406 events and 200 transition events.
+  [31/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 2.196304828582567
+    Prediction failures: 0
+  [32/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 81.63372005557859
+    Prediction failures: 0
+  [33/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 1.7022204977604216
+    Prediction failures: 0
+  [34/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 98.69126771409427
+    Prediction failures: 0
+  [35/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 1.8961043587105488
+    Prediction failures: 0
+  [36/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 47.07357597757357
+    Prediction failures: 0
+
+Replication 7/20: generating System A stream
+Generated 435 events and 200 transition events.
+  [37/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9318181818181818
+    Timing MAE: 2.8267282226952353
+    Prediction failures: 24
+  [38/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 94.2489504856332
+    Prediction failures: 0
+  [39/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 2.4583476117481498
+    Prediction failures: 0
+  [40/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 103.05841214152473
+    Prediction failures: 0
+  [41/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.89
+    Timing MAE: 2.1824802512078594
+    Prediction failures: 0
+  [42/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 75.08659427697707
+    Prediction failures: 0
+
+Replication 8/20: generating System A stream
+Generated 435 events and 200 transition events.
+  [43/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9565217391304348
+    Timing MAE: 2.2544815469243926
+    Prediction failures: 16
+  [44/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 101.64181186966997
+    Prediction failures: 0
+  [45/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9318181818181818
+    Timing MAE: 2.542671653978239
+    Prediction failures: 24
+  [46/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 112.89247720563344
+    Prediction failures: 0
+  [47/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 2.9604439848175486
+    Prediction failures: 0
+  [48/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 104.05695637525851
+    Prediction failures: 0
+
+Replication 9/20: generating System A stream
+Generated 431 events and 200 transition events.
+  [49/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.95
+    Timing MAE: 2.5654520354549306
+    Prediction failures: 0
+  [50/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 85.39051370612032
+    Prediction failures: 0
+  [51/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 3.2045622217689917
+    Prediction failures: 0
+  [52/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 140.54043767702697
+    Prediction failures: 0
+  [53/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 2.729273840378197
+    Prediction failures: 0
+  [54/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 89.0781548777585
+    Prediction failures: 0
+
+Replication 10/20: generating System A stream
+Generated 430 events and 200 transition events.
+  [55/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9565217391304348
+    Timing MAE: 2.59021184112198
+    Prediction failures: 16
+  [56/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 59.841172818469865
+    Prediction failures: 0
+  [57/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.93
+    Timing MAE: 2.5802174645337845
+    Prediction failures: 0
+  [58/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 97.24224434397577
+    Prediction failures: 0
+  [59/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 2.026753093576266
+    Prediction failures: 0
+  [60/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 100.54776754742959
+    Prediction failures: 0
+
+Replication 11/20: generating System A stream
+Generated 418 events and 200 transition events.
+  [61/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.875
+    Timing MAE: 2.8934826630624877
+    Prediction failures: 40
+  [62/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 99.05205820728166
+    Prediction failures: 0
+  [63/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.257172271016588
+    Prediction failures: 0
+  [64/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 155.73850709755692
+    Prediction failures: 0
+  [65/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 1.7171840504824596
+    Prediction failures: 0
+  [66/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 42.65076456477716
+    Prediction failures: 0
+
+Replication 12/20: generating System A stream
+Generated 422 events and 200 transition events.
+  [67/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8902439024390244
+    Timing MAE: 2.841861862566796
+    Prediction failures: 36
+  [68/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 153.20944551653506
+    Prediction failures: 0
+  [69/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 2.130415652317395
+    Prediction failures: 0
+  [70/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 94.49033513350255
+    Prediction failures: 0
+  [71/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.97
+    Timing MAE: 1.8985735139662863
+    Prediction failures: 0
+  [72/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 46.27205705187729
+    Prediction failures: 0
+
+Replication 13/20: generating System A stream
+Generated 438 events and 200 transition events.
+  [73/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9444444444444444
+    Timing MAE: 2.369175222967561
+    Prediction failures: 20
+  [74/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 102.13863850027178
+    Prediction failures: 0
+  [75/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.97
+    Timing MAE: 2.1771363545621645
+    Prediction failures: 0
+  [76/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 83.13474174431347
+    Prediction failures: 0
+  [77/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 2.1789560678079125
+    Prediction failures: 0
+  [78/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 19.9023127162208
+    Prediction failures: 0
+
+Replication 14/20: generating System A stream
+Generated 428 events and 200 transition events.
+  [79/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 2.21157698041293
+    Prediction failures: 0
+  [80/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 84.60700790913452
+    Prediction failures: 0
+  [81/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 2.552307822226542
+    Prediction failures: 0
+  [82/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.87
+    Timing MAE: 76.15869949762242
+    Prediction failures: 0
+  [83/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 2.4499891412511112
+    Prediction failures: 0
+  [84/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 66.51072613435727
+    Prediction failures: 0
+
+Replication 15/20: generating System A stream
+Generated 433 events and 200 transition events.
+  [85/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.96
+    Timing MAE: 1.8784083679238577
+    Prediction failures: 0
+  [86/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 29.80165481662097
+    Prediction failures: 0
+  [87/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.95
+    Timing MAE: 1.834454212302021
+    Prediction failures: 0
+  [88/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 43.08736328523564
+    Prediction failures: 0
+  [89/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 2.0337460329695687
+    Prediction failures: 0
+  [90/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 48.36458504656045
+    Prediction failures: 0
+
+Replication 16/20: generating System A stream
+Generated 427 events and 200 transition events.
+  [91/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 1.9089255567389043
+    Prediction failures: 0
+  [92/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 39.56918280889393
+    Prediction failures: 0
+  [93/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.93
+    Timing MAE: 2.7027711453324144
+    Prediction failures: 0
+  [94/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 79.50513372853524
+    Prediction failures: 0
+  [95/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.91
+    Timing MAE: 2.3538275421051935
+    Prediction failures: 0
+  [96/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 54.944707511404154
+    Prediction failures: 0
+
+Replication 17/20: generating System A stream
+Generated 430 events and 200 transition events.
+  [97/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9186046511627907
+    Timing MAE: 2.5410779108950967
+    Prediction failures: 28
+  [98/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 108.09126860630018
+    Prediction failures: 0
+  [99/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 2.1079248493693394
+    Prediction failures: 0
+  [100/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 101.76312125346483
+    Prediction failures: 0
+  [101/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.96
+    Timing MAE: 2.09882662429005
+    Prediction failures: 0
+  [102/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 18/20: generating System A stream
+Generated 422 events and 200 transition events.
+  [103/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 2.2764346498361268
+    Prediction failures: 0
+  [104/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 47.27884555215202
+    Prediction failures: 0
+  [105/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.635225922005344
+    Prediction failures: 0
+  [106/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 101.17240476404885
+    Prediction failures: 0
+  [107/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.89
+    Timing MAE: 2.187066036177001
+    Prediction failures: 0
+  [108/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 80.263611345516
+    Prediction failures: 0
+
+Replication 19/20: generating System A stream
+Generated 406 events and 200 transition events.
+  [109/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.87
+    Timing MAE: 1.8429353830044195
+    Prediction failures: 0
+  [110/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 67.0246037806383
+    Prediction failures: 0
+  [111/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 2.520238901887592
+    Prediction failures: 0
+  [112/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 146.219003903729
+    Prediction failures: 0
+  [113/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.1187874029000113
+    Prediction failures: 0
+  [114/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 80.01471346755565
+    Prediction failures: 0
+
+Replication 20/20: generating System A stream
+Generated 439 events and 200 transition events.
+  [115/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 2.0285540240440607
+    Prediction failures: 0
+  [116/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.92
+    Timing MAE: 42.87724270200583
+    Prediction failures: 0
+  [117/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 2.6179649941316736
+    Prediction failures: 0
+  [118/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 79.67765454192067
+    Prediction failures: 0
+  [119/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.94
+    Timing MAE: 2.8169792807748237
+    Prediction failures: 0
+  [120/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.9
+    Timing MAE: 99.4668767681953
+    Prediction failures: 0
+
+========================================================================
+SCENARIO: medium_variability
+========================================================================
+Medium-variability operating scenario with intermediate failure-check probability and processing-time drift. One or more scenario parameters were explicitly overridden for this configuration.
+
+Replication 1/20: generating System A stream
+Generated 388 events and 200 transition events.
+  [121/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 2.066291540140896
+    Prediction failures: 0
+  [122/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 81.49099198034412
+    Prediction failures: 0
+  [123/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.87
+    Timing MAE: 2.1125711311595814
+    Prediction failures: 0
+  [124/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 86.26095091446997
+    Prediction failures: 0
+  [125/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.482952952664941
+    Prediction failures: 0
+  [126/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 48.162473561524095
+    Prediction failures: 0
+
+Replication 2/20: generating System A stream
+Generated 394 events and 200 transition events.
+  [127/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.875
+    Timing MAE: 3.330481569239498
+    Prediction failures: 40
+  [128/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 113.58397877334073
+    Prediction failures: 0
+  [129/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 2.766667873710026
+    Prediction failures: 0
+  [130/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 133.4008509799707
+    Prediction failures: 0
+  [131/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.524229070995382
+    Prediction failures: 0
+  [132/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 3/20: generating System A stream
+Generated 386 events and 200 transition events.
+  [133/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.576028294366148
+    Prediction failures: 0
+  [134/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 102.57915404321705
+    Prediction failures: 0
+  [135/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.15157044927344
+    Prediction failures: 0
+  [136/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 77.0876780059636
+    Prediction failures: 0
+  [137/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 2.233356796437975
+    Prediction failures: 0
+  [138/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 78.5272858628025
+    Prediction failures: 0
+
+Replication 4/20: generating System A stream
+Generated 368 events and 200 transition events.
+  [139/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 2.0814550724842382
+    Prediction failures: 0
+  [140/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 68.54361669706962
+    Prediction failures: 0
+  [141/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.302529318344079
+    Prediction failures: 0
+  [142/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 98.7822442116967
+    Prediction failures: 0
+  [143/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.4456377068580735
+    Prediction failures: 0
+  [144/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 77.94305468784738
+    Prediction failures: 0
+
+Replication 5/20: generating System A stream
+Generated 382 events and 200 transition events.
+  [145/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 1.7271498841063877
+    Prediction failures: 0
+  [146/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 45.16694683206679
+    Prediction failures: 0
+  [147/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 1.5772089762358015
+    Prediction failures: 0
+  [148/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 45.92694651622209
+    Prediction failures: 0
+  [149/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.3675817008449487
+    Prediction failures: 0
+  [150/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 33.28304207292867
+    Prediction failures: 0
+
+Replication 6/20: generating System A stream
+Generated 384 events and 200 transition events.
+  [151/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 1.7686568955468975
+    Prediction failures: 0
+  [152/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 82.55191781643556
+    Prediction failures: 0
+  [153/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 1.9608475875994322
+    Prediction failures: 0
+  [154/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 58.49985536310061
+    Prediction failures: 0
+  [155/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.86
+    Timing MAE: 2.0943821313251223
+    Prediction failures: 0
+  [156/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 59.30862719153569
+    Prediction failures: 0
+
+Replication 7/20: generating System A stream
+Generated 378 events and 200 transition events.
+  [157/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 1.8571815990243357
+    Prediction failures: 0
+  [158/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 32.777068984006405
+    Prediction failures: 0
+  [159/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.9567447097753217
+    Prediction failures: 0
+  [160/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 118.96260855137407
+    Prediction failures: 0
+  [161/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.558654431088314
+    Prediction failures: 0
+  [162/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 8/20: generating System A stream
+Generated 398 events and 200 transition events.
+  [163/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.426008222256219
+    Prediction failures: 0
+  [164/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.22122921586998245
+    Prediction failures: 0
+  [165/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.185467857802015
+    Prediction failures: 0
+  [166/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 68.46284478079448
+    Prediction failures: 0
+  [167/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 2.6479373257666325
+    Prediction failures: 0
+  [168/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 26.30810452536269
+    Prediction failures: 0
+
+Replication 9/20: generating System A stream
+Generated 386 events and 200 transition events.
+  [169/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.291304314617813
+    Prediction failures: 0
+  [170/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 82.51141306085246
+    Prediction failures: 0
+  [171/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 3.0323857422257063
+    Prediction failures: 0
+  [172/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 119.35652281386501
+    Prediction failures: 0
+  [173/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.5277851056216893
+    Prediction failures: 0
+  [174/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 118.43493823377773
+    Prediction failures: 0
+
+Replication 10/20: generating System A stream
+Generated 377 events and 200 transition events.
+  [175/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 2.2366288961793503
+    Prediction failures: 0
+  [176/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 108.38384976615575
+    Prediction failures: 0
+  [177/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.251812034914344
+    Prediction failures: 0
+  [178/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 101.92092220635959
+    Prediction failures: 0
+  [179/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.1018802085308685
+    Prediction failures: 0
+  [180/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 50.352602935962246
+    Prediction failures: 0
+
+Replication 11/20: generating System A stream
+Generated 379 events and 200 transition events.
+  [181/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.699764845166382
+    Prediction failures: 0
+  [182/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 135.01361015298028
+    Prediction failures: 0
+  [183/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.125764556965637
+    Prediction failures: 0
+  [184/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 86.18091132468135
+    Prediction failures: 0
+  [185/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 1.8014467593214958
+    Prediction failures: 0
+  [186/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 37.46354129615787
+    Prediction failures: 0
+
+Replication 12/20: generating System A stream
+Generated 388 events and 200 transition events.
+  [187/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.7732812339282025
+    Prediction failures: 0
+  [188/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.09386255387879316
+    Prediction failures: 0
+  [189/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.6672537057172923
+    Prediction failures: 0
+  [190/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 87.57872830111134
+    Prediction failures: 0
+  [191/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.7482457225061863
+    Prediction failures: 0
+  [192/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 108.12226807720084
+    Prediction failures: 0
+
+Replication 13/20: generating System A stream
+Generated 394 events and 200 transition events.
+  [193/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.2944536907341475
+    Prediction failures: 0
+  [194/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 107.93056199555846
+    Prediction failures: 0
+  [195/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.3695183922124325
+    Prediction failures: 0
+  [196/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.11330247675778082
+    Prediction failures: 0
+  [197/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.7449651435124
+    Prediction failures: 0
+  [198/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 58.30648768929186
+    Prediction failures: 0
+
+Replication 14/20: generating System A stream
+Generated 387 events and 200 transition events.
+  [199/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 1.6911665018177817
+    Prediction failures: 0
+  [200/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 49.369083582598904
+    Prediction failures: 0
+  [201/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 2.537215529267786
+    Prediction failures: 0
+  [202/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 116.12460677427468
+    Prediction failures: 0
+  [203/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.401695493025726
+    Prediction failures: 0
+  [204/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 43.73341738160817
+    Prediction failures: 0
+
+Replication 15/20: generating System A stream
+Generated 409 events and 200 transition events.
+  [205/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.68
+    Timing MAE: 1.189459629520651
+    Prediction failures: 0
+  [206/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.4
+    Timing MAE: 13.831375524760185
+    Prediction failures: 0
+  [207/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.87
+    Timing MAE: 2.570345405187613
+    Prediction failures: 0
+  [208/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 69.09745646647177
+    Prediction failures: 0
+  [209/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.87
+    Timing MAE: 2.7421736475200302
+    Prediction failures: 0
+  [210/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 49.478024204220574
+    Prediction failures: 0
+
+Replication 16/20: generating System A stream
+Generated 395 events and 200 transition events.
+  [211/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.003443871790265
+    Prediction failures: 0
+  [212/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 76.10606197839617
+    Prediction failures: 0
+  [213/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.4646185168759303
+    Prediction failures: 0
+  [214/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 86.47586643524306
+    Prediction failures: 0
+  [215/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.89
+    Timing MAE: 2.8444835714827192
+    Prediction failures: 0
+  [216/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.88
+    Timing MAE: 16.823043065730783
+    Prediction failures: 0
+
+Replication 17/20: generating System A stream
+Generated 390 events and 200 transition events.
+  [217/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.7754495978503986
+    Prediction failures: 0
+  [218/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 95.92950795918264
+    Prediction failures: 0
+  [219/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 2.4648509822821016
+    Prediction failures: 0
+  [220/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 87.01019149277921
+    Prediction failures: 0
+  [221/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.0729446492300165
+    Prediction failures: 0
+  [222/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 78.06454471832953
+    Prediction failures: 0
+
+Replication 18/20: generating System A stream
+Generated 370 events and 200 transition events.
+  [223/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.4343906712739565
+    Prediction failures: 0
+  [224/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 100.01070252783562
+    Prediction failures: 0
+  [225/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.544065646015969
+    Prediction failures: 0
+  [226/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 112.30010098300771
+    Prediction failures: 0
+  [227/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 2.6605670548687783
+    Prediction failures: 0
+  [228/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 19/20: generating System A stream
+Generated 382 events and 200 transition events.
+  [229/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 2.2418251277000603
+    Prediction failures: 0
+  [230/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 100.1128491345139
+    Prediction failures: 0
+  [231/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.85
+    Timing MAE: 2.3812265117284848
+    Prediction failures: 0
+  [232/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 94.3118471883119
+    Prediction failures: 0
+  [233/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 2.7968777123408626
+    Prediction failures: 0
+  [234/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 68.76713966092203
+    Prediction failures: 0
+
+Replication 20/20: generating System A stream
+Generated 383 events and 200 transition events.
+  [235/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 2.3168941482074557
+    Prediction failures: 0
+  [236/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 92.48461731445221
+    Prediction failures: 0
+  [237/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.83
+    Timing MAE: 2.6781936464089493
+    Prediction failures: 0
+  [238/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 59.81293091151627
+    Prediction failures: 0
+  [239/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 3.227771975352281
+    Prediction failures: 0
+  [240/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 88.48077493512204
+    Prediction failures: 0
+
+========================================================================
+SCENARIO: high_variability
+========================================================================
+High-variability operating scenario with a higher configured failure-check probability and stronger processing-time drift. One or more scenario parameters were explicitly overridden for this configuration.
+
+Replication 1/20: generating System A stream
+Generated 372 events and 200 transition events.
+  [241/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 2.2944435701297428
+    Prediction failures: 0
+  [242/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 93.02121603720576
+    Prediction failures: 0
+  [243/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 1.9664109092153101
+    Prediction failures: 0
+  [244/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 68.79198937943872
+    Prediction failures: 0
+  [245/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.81
+    Timing MAE: 2.5266819869782466
+    Prediction failures: 0
+  [246/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 2/20: generating System A stream
+Generated 350 events and 200 transition events.
+  [247/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 2.567160135144941
+    Prediction failures: 0
+  [248/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.66
+    Timing MAE: 80.63215029332768
+    Prediction failures: 0
+  [249/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.39454825077901
+    Prediction failures: 0
+  [250/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 104.5189612082241
+    Prediction failures: 0
+  [251/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.376974013926368
+    Prediction failures: 0
+  [252/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.69
+    Timing MAE: 54.20052432214988
+    Prediction failures: 0
+
+Replication 3/20: generating System A stream
+Generated 365 events and 200 transition events.
+  [253/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.5727069699531753
+    Prediction failures: 0
+  [254/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 95.44408493131252
+    Prediction failures: 0
+  [255/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.1870361961626714
+    Prediction failures: 0
+  [256/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.12707160997115352
+    Prediction failures: 0
+  [257/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.5999470509815863
+    Prediction failures: 0
+  [258/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 72.7041475674808
+    Prediction failures: 0
+
+Replication 4/20: generating System A stream
+Generated 337 events and 200 transition events.
+  [259/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.61
+    Timing MAE: 2.166305411502786
+    Prediction failures: 0
+  [260/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.61
+    Timing MAE: 95.186462759632
+    Prediction failures: 0
+  [261/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.71
+    Timing MAE: 2.1304780531988476
+    Prediction failures: 0
+  [262/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.39051866911211164
+    Prediction failures: 0
+  [263/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 2.254604233465679
+    Prediction failures: 0
+  [264/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 5/20: generating System A stream
+Generated 371 events and 200 transition events.
+  [265/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 1.720551875564641
+    Prediction failures: 0
+  [266/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 41.12408056060204
+    Prediction failures: 0
+  [267/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 1.97027457849107
+    Prediction failures: 0
+  [268/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.71
+    Timing MAE: 21.394433329308796
+    Prediction failures: 0
+  [269/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.7255279411998785
+    Prediction failures: 0
+  [270/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 21.175214496278976
+    Prediction failures: 0
+
+Replication 6/20: generating System A stream
+Generated 358 events and 200 transition events.
+  [271/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 2.177066560909425
+    Prediction failures: 0
+  [272/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.69
+    Timing MAE: 96.9381151598324
+    Prediction failures: 0
+  [273/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 1.858894138016439
+    Prediction failures: 0
+  [274/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.66
+    Timing MAE: 79.55855100460147
+    Prediction failures: 0
+  [275/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 2.536047708394303
+    Prediction failures: 0
+  [276/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 7/20: generating System A stream
+Generated 357 events and 200 transition events.
+  [277/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.63
+    Timing MAE: 1.9501837234964683
+    Prediction failures: 0
+  [278/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.37
+    Timing MAE: 69.66037659060503
+    Prediction failures: 0
+  [279/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 2.527394426109832
+    Prediction failures: 0
+  [280/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 106.61077451710378
+    Prediction failures: 0
+  [281/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.7249469031787643
+    Prediction failures: 0
+  [282/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 62.111812643866116
+    Prediction failures: 0
+
+Replication 8/20: generating System A stream
+Generated 350 events and 200 transition events.
+  [283/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.69
+    Timing MAE: 1.981541256912874
+    Prediction failures: 0
+  [284/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.45
+    Timing MAE: 109.7814672937917
+    Prediction failures: 0
+  [285/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 2.356329131076272
+    Prediction failures: 0
+  [286/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.65
+    Timing MAE: 130.32298398068704
+    Prediction failures: 0
+  [287/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.8575828285752207
+    Prediction failures: 0
+  [288/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.69
+    Timing MAE: 90.57852521826209
+    Prediction failures: 0
+
+Replication 9/20: generating System A stream
+Generated 369 events and 200 transition events.
+  [289/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.4469889943941157
+    Prediction failures: 0
+  [290/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 98.00157876871793
+    Prediction failures: 0
+  [291/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 2.645648919876038
+    Prediction failures: 0
+  [292/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 73.63045300888166
+    Prediction failures: 0
+  [293/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 3.2158714298595603
+    Prediction failures: 0
+  [294/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 104.46420896051627
+    Prediction failures: 0
+
+Replication 10/20: generating System A stream
+Generated 366 events and 200 transition events.
+  [295/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.6998322040853764
+    Prediction failures: 0
+  [296/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.2328857431093354
+    Prediction failures: 0
+  [297/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.82
+    Timing MAE: 2.4074906083721483
+    Prediction failures: 0
+  [298/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 91.68997104547732
+    Prediction failures: 0
+  [299/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.631386385262142
+    Prediction failures: 0
+  [300/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.71
+    Timing MAE: 55.955290120236036
+    Prediction failures: 0
+
+Replication 11/20: generating System A stream
+Generated 375 events and 200 transition events.
+  [301/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 2.9621723544288807
+    Prediction failures: 0
+  [302/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.69
+    Timing MAE: 141.79945726585933
+    Prediction failures: 0
+  [303/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.4074636121709916
+    Prediction failures: 0
+  [304/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.4586760683166631
+    Prediction failures: 0
+  [305/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.568926828346533
+    Prediction failures: 0
+  [306/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 12/20: generating System A stream
+Generated 369 events and 200 transition events.
+  [307/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 2.305124941504254
+    Prediction failures: 0
+  [308/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.71
+    Timing MAE: 90.60893805201289
+    Prediction failures: 0
+  [309/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 2.4535596836991287
+    Prediction failures: 0
+  [310/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.68
+    Timing MAE: 101.53606322534635
+    Prediction failures: 0
+  [311/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 3.1468812552660594
+    Prediction failures: 0
+  [312/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 69.99561145871073
+    Prediction failures: 0
+
+Replication 13/20: generating System A stream
+Generated 355 events and 200 transition events.
+  [313/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 2.203547319809382
+    Prediction failures: 0
+  [314/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.66
+    Timing MAE: 118.4065258795852
+    Prediction failures: 0
+  [315/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 2.4462059453100693
+    Prediction failures: 0
+  [316/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.66
+    Timing MAE: 133.20851099080647
+    Prediction failures: 0
+  [317/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 2.787840015592242
+    Prediction failures: 0
+  [318/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.68
+    Timing MAE: 101.32593005297859
+    Prediction failures: 0
+
+Replication 14/20: generating System A stream
+Generated 352 events and 200 transition events.
+  [319/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 1.7759735295889838
+    Prediction failures: 0
+  [320/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.2648982940185505
+    Prediction failures: 0
+  [321/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.71
+    Timing MAE: 1.8990818763937507
+    Prediction failures: 0
+  [322/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.62
+    Timing MAE: 98.09377268932866
+    Prediction failures: 0
+  [323/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 2.1998383160738175
+    Prediction failures: 0
+  [324/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 15/20: generating System A stream
+Generated 386 events and 200 transition events.
+  [325/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.67
+    Timing MAE: 1.5983603425690354
+    Prediction failures: 0
+  [326/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.13
+    Timing MAE: 53.933916275863254
+    Prediction failures: 0
+  [327/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 2.6582235798394196
+    Prediction failures: 0
+  [328/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 60.26598576650665
+    Prediction failures: 0
+  [329/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.84
+    Timing MAE: 3.329363958117234
+    Prediction failures: 0
+  [330/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.78
+    Timing MAE: 37.66878702933213
+    Prediction failures: 0
+
+Replication 16/20: generating System A stream
+Generated 356 events and 200 transition events.
+  [331/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.1977159925542415
+    Prediction failures: 0
+  [332/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 86.55063256188723
+    Prediction failures: 0
+  [333/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 2.191377203268218
+    Prediction failures: 0
+  [334/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.68
+    Timing MAE: 98.48459675320828
+    Prediction failures: 0
+  [335/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 2.6451864012308186
+    Prediction failures: 0
+  [336/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.67
+    Timing MAE: 84.0665827830584
+    Prediction failures: 0
+
+Replication 17/20: generating System A stream
+Generated 360 events and 200 transition events.
+  [337/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.75
+    Timing MAE: 1.7482171773420438
+    Prediction failures: 0
+  [338/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.69
+    Timing MAE: 57.21669194552279
+    Prediction failures: 0
+  [339/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.74
+    Timing MAE: 2.3875570788556546
+    Prediction failures: 0
+  [340/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.68
+    Timing MAE: 62.57689768820177
+    Prediction failures: 0
+  [341/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.184155332476079
+    Prediction failures: 0
+  [342/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.72
+    Timing MAE: 73.05225563461579
+    Prediction failures: 0
+
+Replication 18/20: generating System A stream
+Generated 360 events and 200 transition events.
+  [343/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 2.4851179110901254
+    Prediction failures: 0
+  [344/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.71
+    Timing MAE: 86.61846618923389
+    Prediction failures: 0
+  [345/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.59525353323543
+    Prediction failures: 0
+  [346/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 72.05295631557341
+    Prediction failures: 0
+  [347/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.934651762396651
+    Prediction failures: 0
+  [348/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Replication 19/20: generating System A stream
+Generated 358 events and 200 transition events.
+  [349/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.67
+    Timing MAE: 1.8612173005461197
+    Prediction failures: 0
+  [350/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.4
+    Timing MAE: 92.2376534115685
+    Prediction failures: 0
+  [351/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.8
+    Timing MAE: 2.37800921290754
+    Prediction failures: 0
+  [352/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.73
+    Timing MAE: 56.04863452084798
+    Prediction failures: 0
+  [353/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.76
+    Timing MAE: 2.7580717832502817
+    Prediction failures: 0
+  [354/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.68
+    Timing MAE: 100.74396327684758
+    Prediction failures: 0
+
+Replication 20/20: generating System A stream
+Generated 367 events and 200 transition events.
+  [355/360] train=20, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.79
+    Timing MAE: 2.639497442306281
+    Prediction failures: 0
+  [356/360] train=20, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.01
+    Timing MAE: 0.16020444884921403
+    Prediction failures: 0
+  [357/360] train=50, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 2.423489881848428
+    Prediction failures: 0
+  [358/360] train=50, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.7
+    Timing MAE: 56.15234020291424
+    Prediction failures: 0
+  [359/360] train=100, approach=rolling
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.77
+    Timing MAE: 3.152606829043855
+    Prediction failures: 0
+  [360/360] train=100, approach=open_loop
+    Completed: 100 evaluation transitions.
+    State accuracy: 0.0
+    Timing MAE: None
+    Prediction failures: 0
+
+Aggregating replication-level results...
+Exporting five-state confusion matrix counts...
+Five-state confusion counts: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/aggregated/p1_1_confusion_matrix_counts.csv (450 rows)
+Generating P1.1 plots...
+P1.1 plotting complete: 5 figure(s) generated.
+  - 01_state_prediction_accuracy.png
+  - 02_timing_prediction_errors.png
+  - 03_timing_error_distributions.png
+  - 04_state_confusion_matrices.png
+  - 05_example_prediction_timeline.png
+
+========================================================================
+P1.1 BATCH FINISHED
+========================================================================
+Configurations completed in this invocation: 360
+Replication results: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/results/p1_1_replication_results.csv
+Raw predictions: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/raw/p1_1_prediction_records.csv
+Prediction audit: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/raw/p1_1_prediction_audit.csv
+Aggregated results: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/aggregated/p1_1_aggregated_results.csv
+Paired comparisons: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/aggregated/p1_1_paired_comparisons.csv
+Confusion matrix counts: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/aggregated/p1_1_confusion_matrix_counts.csv
+Plots: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expP1.1_Final/experiments/P1_1/plots
+
+========================================================================
+P1.1 EXECUTION COMPLETED SUCCESSFULLY
+========================================================================

@@ -1,0 +1,77 @@
+========================================================================
+L3 experiment output: L3_Machine_State_Transition_Learning
+Output file: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/results/reports/output.txt
+========================================================================
+2026-12-01 22:35:15,877 | INFO | =================================================================
+2026-12-01 22:35:15,877 | INFO | STARTING L3_Machine_State_Transition_Learning
+2026-12-01 22:35:15,877 | INFO | =================================================================
+2026-12-01 22:35:15,877 | INFO | Replication 1/30 | Seed: 20261131
+2026-12-01 22:35:15,882 | INFO | Replication 1 completed successfully.
+2026-12-01 22:35:15,883 | INFO | Replication 2/30 | Seed: 20261132
+2026-12-01 22:35:15,887 | INFO | Replication 2 completed successfully.
+2026-12-01 22:35:15,887 | INFO | Replication 3/30 | Seed: 20261133
+2026-12-01 22:35:15,891 | INFO | Replication 3 completed successfully.
+2026-12-01 22:35:15,891 | INFO | Replication 4/30 | Seed: 20261134
+2026-12-01 22:35:15,896 | INFO | Replication 4 completed successfully.
+2026-12-01 22:35:15,896 | INFO | Replication 5/30 | Seed: 20261135
+2026-12-01 22:35:15,900 | INFO | Replication 5 completed successfully.
+2026-12-01 22:35:15,900 | INFO | Replication 6/30 | Seed: 20261136
+2026-12-01 22:35:15,905 | INFO | Replication 6 completed successfully.
+2026-12-01 22:35:15,905 | INFO | Replication 7/30 | Seed: 20261137
+2026-12-01 22:35:15,909 | INFO | Replication 7 completed successfully.
+2026-12-01 22:35:15,909 | INFO | Replication 8/30 | Seed: 20261138
+2026-12-01 22:35:15,913 | INFO | Replication 8 completed successfully.
+2026-12-01 22:35:15,913 | INFO | Replication 9/30 | Seed: 20261139
+2026-12-01 22:35:15,918 | INFO | Replication 9 completed successfully.
+2026-12-01 22:35:15,918 | INFO | Replication 10/30 | Seed: 20261140
+2026-12-01 22:35:15,923 | INFO | Replication 10 completed successfully.
+2026-12-01 22:35:15,923 | INFO | Replication 11/30 | Seed: 20261141
+2026-12-01 22:35:15,928 | INFO | Replication 11 completed successfully.
+2026-12-01 22:35:15,928 | INFO | Replication 12/30 | Seed: 20261142
+2026-12-01 22:35:15,932 | INFO | Replication 12 completed successfully.
+2026-12-01 22:35:15,932 | INFO | Replication 13/30 | Seed: 20261143
+2026-12-01 22:35:15,937 | INFO | Replication 13 completed successfully.
+2026-12-01 22:35:15,937 | INFO | Replication 14/30 | Seed: 20261144
+2026-12-01 22:35:15,942 | INFO | Replication 14 completed successfully.
+2026-12-01 22:35:15,942 | INFO | Replication 15/30 | Seed: 20261145
+2026-12-01 22:35:15,946 | INFO | Replication 15 completed successfully.
+2026-12-01 22:35:15,946 | INFO | Replication 16/30 | Seed: 20261146
+2026-12-01 22:35:15,951 | INFO | Replication 16 completed successfully.
+2026-12-01 22:35:15,951 | INFO | Replication 17/30 | Seed: 20261147
+2026-12-01 22:35:15,955 | INFO | Replication 17 completed successfully.
+2026-12-01 22:35:15,955 | INFO | Replication 18/30 | Seed: 20261148
+2026-12-01 22:35:15,960 | INFO | Replication 18 completed successfully.
+2026-12-01 22:35:15,960 | INFO | Replication 19/30 | Seed: 20261149
+2026-12-01 22:35:15,965 | INFO | Replication 19 completed successfully.
+2026-12-01 22:35:15,965 | INFO | Replication 20/30 | Seed: 20261150
+2026-12-01 22:35:15,970 | INFO | Replication 20 completed successfully.
+2026-12-01 22:35:15,970 | INFO | Replication 21/30 | Seed: 20261151
+2026-12-01 22:35:15,975 | INFO | Replication 21 completed successfully.
+2026-12-01 22:35:15,975 | INFO | Replication 22/30 | Seed: 20261152
+2026-12-01 22:35:15,979 | INFO | Replication 22 completed successfully.
+2026-12-01 22:35:15,979 | INFO | Replication 23/30 | Seed: 20261153
+2026-12-01 22:35:15,984 | INFO | Replication 23 completed successfully.
+2026-12-01 22:35:15,984 | INFO | Replication 24/30 | Seed: 20261154
+2026-12-01 22:35:15,989 | INFO | Replication 24 completed successfully.
+2026-12-01 22:35:15,989 | INFO | Replication 25/30 | Seed: 20261155
+2026-12-01 22:35:15,993 | INFO | Replication 25 completed successfully.
+2026-12-01 22:35:15,993 | INFO | Replication 26/30 | Seed: 20261156
+2026-12-01 22:35:15,998 | INFO | Replication 26 completed successfully.
+2026-12-01 22:35:15,998 | INFO | Replication 27/30 | Seed: 20261157
+2026-12-01 22:35:16,015 | INFO | Replication 27 completed successfully.
+2026-12-01 22:35:16,015 | INFO | Replication 28/30 | Seed: 20261158
+2026-12-01 22:35:16,019 | INFO | Replication 28 completed successfully.
+2026-12-01 22:35:16,020 | INFO | Replication 29/30 | Seed: 20261159
+2026-12-01 22:35:16,024 | INFO | Replication 29 completed successfully.
+2026-12-01 22:35:16,024 | INFO | Replication 30/30 | Seed: 20261160
+2026-12-01 22:35:16,028 | INFO | Replication 30 completed successfully.
+2026-12-01 22:35:18,233 | INFO | =================================================================
+2026-12-01 22:35:18,233 | INFO | L3 EXPERIMENT COMPLETED
+2026-12-01 22:35:18,233 | INFO | Successful replications: 30
+2026-12-01 22:35:18,233 | INFO | Sample sizes: (20, 50, 100, 250)
+2026-12-01 22:35:18,233 | INFO | Raw results: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/results/raw
+2026-12-01 22:35:18,233 | INFO | Aggregated results: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/results/aggregated
+2026-12-01 22:35:18,233 | INFO | Matrices: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/results/matrices
+2026-12-01 22:35:18,233 | INFO | Plots: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/results/plots
+2026-12-01 22:35:18,233 | INFO | Full output: /Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/results/reports/output.txt
+2026-12-01 22:35:18,233 | INFO | =================================================================

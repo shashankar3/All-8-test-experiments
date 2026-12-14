@@ -1,0 +1,15 @@
+scenario,event_count_target,failure_state,failure_cycles,replication,twin_job_context_accuracy,twin_worker_context_accuracy,twin_queue_mae,twin_failure_status_accuracy,baseline_job_context_accuracy,baseline_worker_context_accuracy,baseline_queue_mae,baseline_failure_status_accuracy
+S1_PILOT_NORMAL__N100,100,,0,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_NORMAL__N100,100,,0,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_NORMAL__N250,250,,0,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_NORMAL__N250,250,,0,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_NORMAL__N500,500,,0,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_NORMAL__N500,500,,0,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_IDLE__N100__CYCLES5,100,IDLE,5,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_IDLE__N100__CYCLES5,100,IDLE,5,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_SETUP__N100__CYCLES5,100,SETUP,5,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_SETUP__N100__CYCLES5,100,SETUP,5,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_PROCESSING__N100__CYCLES5,100,PROCESSING,5,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_PROCESSING__N100__CYCLES5,100,PROCESSING,5,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_MIXED__N100__CYCLES3,100,MIXED,3,1,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0
+S1_PILOT_MIXED__N100__CYCLES3,100,MIXED,3,2,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0

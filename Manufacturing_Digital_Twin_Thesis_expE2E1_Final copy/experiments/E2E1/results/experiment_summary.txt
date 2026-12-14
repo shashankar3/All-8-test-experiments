@@ -1,0 +1,105 @@
+E2E1 EXPERIMENT SUMMARY
+========================================================================
+Generated (UTC): 2026-12-10T20:36:39.056342+00:00
+Experiment: E2E1_Full_Adaptive_vs_Static
+Configured scenarios: E2E1_01, E2E1_02, E2E1_03, E2E1_04
+Scenarios present in this output: E2E1_01, E2E1_02, E2E1_03, E2E1_04
+Output scope: configured full run
+Configured replications per scenario: 20
+Training interval: [0, 1000.0)
+Evaluation interval: [1000.0, 1200.0)
+Scenario processing-duration scale is active from simulation time zero.
+No distinct drift-onset time or stable-control false-alarm rate is assumed.
+Paired difference convention: static error - adaptive error (positive favours adaptive).
+Statistical unit: independent System A replication.
+
+REPLICATION COUNTS
+------------------------------------------------------------------------
+E2E1_01 | adaptive: 20 replications
+E2E1_01 | static: 20 replications
+E2E1_02 | adaptive: 20 replications
+E2E1_02 | static: 20 replications
+E2E1_03 | adaptive: 20 replications
+E2E1_03 | static: 20 replications
+E2E1_04 | adaptive: 20 replications
+E2E1_04 | static: 20 replications
+
+AGGREGATED METRICS
+------------------------------------------------------------------------
+E2E1_01 | architecture | adaptive | state_mismatch_percent: mean=0, SD=0, 95% CI=[0, 0], n=20
+E2E1_01 | architecture | static | state_mismatch_percent: mean=53.5064, SD=11.0469, 95% CI=[48.3363, 58.6765], n=20
+E2E1_02 | architecture | adaptive | state_mismatch_percent: mean=0, SD=0, 95% CI=[0, 0], n=20
+E2E1_02 | architecture | static | state_mismatch_percent: mean=43.0123, SD=6.11948, 95% CI=[40.1483, 45.8763], n=20
+E2E1_03 | architecture | adaptive | state_mismatch_percent: mean=0, SD=0, 95% CI=[0, 0], n=20
+E2E1_03 | architecture | static | state_mismatch_percent: mean=67.5549, SD=7.20146, 95% CI=[64.1845, 70.9252], n=20
+E2E1_04 | architecture | adaptive | state_mismatch_percent: mean=0, SD=0, 95% CI=[0, 0], n=20
+E2E1_04 | architecture | static | state_mismatch_percent: mean=71.0393, SD=8.7392, 95% CI=[66.9493, 75.1294], n=20
+E2E1_01 | architecture | adaptive | transition_mae: mean=2.48219, SD=0.420942, 95% CI=[2.28518, 2.67919], n=20
+E2E1_01 | architecture | static | transition_mae: mean=47.5596, SD=9.59743, 95% CI=[43.0679, 52.0513], n=20
+E2E1_02 | architecture | adaptive | transition_mae: mean=2.57424, SD=0.639809, 95% CI=[2.2748, 2.87368], n=20
+E2E1_02 | architecture | static | transition_mae: mean=46.0058, SD=10.9709, 95% CI=[40.8713, 51.1403], n=20
+E2E1_03 | architecture | adaptive | transition_mae: mean=2.61449, SD=0.386366, 95% CI=[2.43366, 2.79531], n=20
+E2E1_03 | architecture | static | transition_mae: mean=43.4146, SD=11.2509, 95% CI=[38.1491, 48.6802], n=20
+E2E1_04 | architecture | adaptive | transition_mae: mean=2.69139, SD=0.539745, 95% CI=[2.43878, 2.94399], n=20
+E2E1_04 | architecture | static | transition_mae: mean=46.5443, SD=16.7154, 95% CI=[38.7213, 54.3674], n=20
+E2E1_01 | architecture | adaptive | transition_rmse: mean=3.67798, SD=0.704113, 95% CI=[3.34845, 4.00752], n=20
+E2E1_01 | architecture | static | transition_rmse: mean=53.7117, SD=10.4014, 95% CI=[48.8437, 58.5797], n=20
+E2E1_02 | architecture | adaptive | transition_rmse: mean=3.98826, SD=0.991861, 95% CI=[3.52406, 4.45247], n=20
+E2E1_02 | architecture | static | transition_rmse: mean=52.0173, SD=11.6091, 95% CI=[46.584, 57.4505], n=20
+E2E1_03 | architecture | adaptive | transition_rmse: mean=4.05872, SD=0.857305, 95% CI=[3.65749, 4.45995], n=20
+E2E1_03 | architecture | static | transition_rmse: mean=49.6132, SD=12.3811, 95% CI=[43.8187, 55.4077], n=20
+E2E1_04 | architecture | adaptive | transition_rmse: mean=4.10475, SD=0.866712, 95% CI=[3.69911, 4.51038], n=20
+E2E1_04 | architecture | static | transition_rmse: mean=52.9696, SD=18.2584, 95% CI=[44.4244, 61.5147], n=20
+E2E1_01 | architecture | static | duration_mae: mean=3.3592, SD=0.604284, 95% CI=[3.07639, 3.64201], n=20
+E2E1_02 | architecture | static | duration_mae: mean=3.87862, SD=1.43844, 95% CI=[3.20541, 4.55183], n=20
+E2E1_03 | architecture | static | duration_mae: mean=3.81119, SD=0.663299, 95% CI=[3.50076, 4.12162], n=20
+E2E1_04 | architecture | static | duration_mae: mean=3.75025, SD=0.929386, 95% CI=[3.31528, 4.18522], n=20
+E2E1_01 | architecture | static | duration_rmse: mean=4.83864, SD=0.735944, 95% CI=[4.49421, 5.18307], n=20
+E2E1_02 | architecture | static | duration_rmse: mean=5.73431, SD=1.52871, 95% CI=[5.01885, 6.44977], n=20
+E2E1_03 | architecture | static | duration_rmse: mean=4.81067, SD=0.740195, 95% CI=[4.46425, 5.1571], n=20
+E2E1_04 | architecture | static | duration_rmse: mean=4.80755, SD=0.952271, 95% CI=[4.36188, 5.25323], n=20
+E2E1_01 | architecture | adaptive | parameter_abs_error_final: mean=0.214341, SD=0.173366, 95% CI=[0.133203, 0.295478], n=20
+E2E1_01 | architecture | static | parameter_abs_error_final: mean=0.14773, SD=0.111614, 95% CI=[0.0954928, 0.199967], n=20
+E2E1_02 | architecture | adaptive | parameter_abs_error_final: mean=0.187905, SD=0.137641, 95% CI=[0.123487, 0.252323], n=20
+E2E1_02 | architecture | static | parameter_abs_error_final: mean=0.159709, SD=0.118222, 95% CI=[0.104379, 0.215038], n=20
+E2E1_03 | architecture | adaptive | parameter_abs_error_final: mean=0.136748, SD=0.11865, 95% CI=[0.0812181, 0.192278], n=20
+E2E1_03 | architecture | static | parameter_abs_error_final: mean=0.120686, SD=0.0687955, 95% CI=[0.0884884, 0.152883], n=20
+E2E1_04 | architecture | adaptive | parameter_abs_error_final: mean=0.106725, SD=0.0847376, 95% CI=[0.0670666, 0.146384], n=20
+E2E1_04 | architecture | static | parameter_abs_error_final: mean=0.0896723, SD=0.0490621, 95% CI=[0.0667105, 0.112634], n=20
+E2E1_01 | paired_difference | static_minus_adaptive | state_mismatch_percent: mean=53.5064, SD=11.0469, 95% CI=[48.3363, 58.6765], n=20
+E2E1_01 | paired_difference | static_minus_adaptive | transition_mae: mean=45.0774, SD=9.49468, 95% CI=[40.6338, 49.5211], n=20
+E2E1_01 | paired_difference | static_minus_adaptive | transition_rmse: mean=50.0337, SD=10.2706, 95% CI=[45.2269, 54.8405], n=20
+E2E1_01 | paired_difference | static_minus_adaptive | parameter_abs_error_final: mean=-0.0666106, SD=0.150815, 95% CI=[-0.137194, 0.00397299], n=20
+E2E1_02 | paired_difference | static_minus_adaptive | state_mismatch_percent: mean=43.0123, SD=6.11948, 95% CI=[40.1483, 45.8763], n=20
+E2E1_02 | paired_difference | static_minus_adaptive | transition_mae: mean=43.4316, SD=10.4947, 95% CI=[38.5199, 48.3432], n=20
+E2E1_02 | paired_difference | static_minus_adaptive | transition_rmse: mean=48.029, SD=10.8329, 95% CI=[42.9591, 53.099], n=20
+E2E1_02 | paired_difference | static_minus_adaptive | parameter_abs_error_final: mean=-0.028196, SD=0.172122, 95% CI=[-0.108752, 0.0523595], n=20
+E2E1_03 | paired_difference | static_minus_adaptive | state_mismatch_percent: mean=67.5549, SD=7.20146, 95% CI=[64.1845, 70.9252], n=20
+E2E1_03 | paired_difference | static_minus_adaptive | transition_mae: mean=40.8002, SD=11.0923, 95% CI=[35.6088, 45.9915], n=20
+E2E1_03 | paired_difference | static_minus_adaptive | transition_rmse: mean=45.5545, SD=12.1819, 95% CI=[39.8532, 51.2558], n=20
+E2E1_03 | paired_difference | static_minus_adaptive | parameter_abs_error_final: mean=-0.0160622, SD=0.123104, 95% CI=[-0.0736769, 0.0415525], n=20
+E2E1_04 | paired_difference | static_minus_adaptive | state_mismatch_percent: mean=71.0393, SD=8.7392, 95% CI=[66.9493, 75.1294], n=20
+E2E1_04 | paired_difference | static_minus_adaptive | transition_mae: mean=43.8529, SD=16.4164, 95% CI=[36.1698, 51.5361], n=20
+E2E1_04 | paired_difference | static_minus_adaptive | transition_rmse: mean=48.8648, SD=17.9894, 95% CI=[40.4455, 57.2841], n=20
+E2E1_04 | paired_difference | static_minus_adaptive | parameter_abs_error_final: mean=-0.0170528, SD=0.0892677, 95% CI=[-0.0588314, 0.0247258], n=20
+
+PLOT OUTPUTS
+------------------------------------------------------------------------
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/01_timing_error_over_time.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/02_state_mismatch_over_time.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/03_evaluation_timing_mae_by_scenario.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/04_paired_fidelity_improvement.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/05_per_state_mismatch_heatmap.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/06_timing_duration_error_distributions.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/07_drift_detection_adaptation_timeline.png
+/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expE2E1_Final/experiments/E2E1/results/plots/08_relative_fidelity_improvement.png
+
+INTERPRETATION NOTES
+------------------------------------------------------------------------
+Transition-sequence accuracy is reported separately from time-weighted state mismatch.
+Duration metrics describe static open-loop holding-time forecasts only. For adaptive rolling one-step predictions, holding-time error is algebraically identical to transition timing error and is not reported twice.
+Static duration comparison: the first forecast uses the actual residual duration from the evaluation boundary; subsequent forecasts use complete durations between consecutive actual transitions.
+The static evaluator uses strict chronological ordinal matching and does not realign after divergence.
+An active adaptive prediction at t=1200 is censored/pending, not scored as an error.
+Detection and adaptation event counts are descriptive; no drift-onset detection delay is calculated because the scenario scale is active from t=0.
+False-alarm rates are not estimated because this four-scenario design has no stable-control condition.

@@ -1,0 +1,14 @@
+2026-12-01 11:29:02,365 | INFO | =================================================================
+2026-12-01 11:29:02,366 | INFO | STARTING L3_Machine_State_Transition_Learning
+2026-12-01 11:29:02,366 | INFO | =================================================================
+2026-12-01 11:29:02,368 | INFO | Replication 1/30 | Seed: 20261131
+2026-12-01 11:29:02,368 | ERROR | Replication 1 failed.
+Traceback (most recent call last):
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/run_experiment.py", line 617, in main
+    generate_sequences(seed)
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/run_experiment.py", line 180, in generate_sequences
+    training_generator = TransitionGenerator(
+                         ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shashank/Documents/Manufacturing_Digital_Twin_Thesis_expL3_Final/experiments/L3/system_a/transition_generator.py", line 118, in __init__
+    raise TypeError(
+TypeError: initial_state must be a MachineState value.

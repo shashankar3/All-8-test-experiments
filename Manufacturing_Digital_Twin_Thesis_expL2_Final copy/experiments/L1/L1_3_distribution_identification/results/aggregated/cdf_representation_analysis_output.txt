@@ -1,0 +1,60 @@
+L1.3 - THEORETICAL CDF REPRESENTATION COMPARISON
+========================================================================
+
+Fixed-family baseline: Normal distribution fitted by MLE
+to the same observations used by the proposed method.
+
+Proposed method: candidate distribution selected by the
+lowest KS statistic after fitting all candidate families.
+
+CDF distance:
+D = sup_x |F_true(x) - F_fitted(x)|
+
+Paired improvement:
+Delta D = D_fixed_Normal - D_KS_selected
+
+Positive Delta D means the KS-selected candidate is closer
+to the true theoretical CDF.
+
+The 95% intervals below are paired t-confidence intervals
+across replications. They are not Wilson intervals.
+
+OVERALL RESULTS BY SAMPLE SIZE
+------------------------------------------------------------------------
+n= 20 | Fixed Normal D=0.119639 | Selected D=0.096777 | Mean improvement=0.022861 | 95% CI=[0.013804, 0.031919]
+n= 50 | Fixed Normal D=0.091989 | Selected D=0.062777 | Mean improvement=0.029212 | 95% CI=[0.021138, 0.037286]
+n=100 | Fixed Normal D=0.084723 | Selected D=0.041412 | Mean improvement=0.043312 | 95% CI=[0.035305, 0.051318]
+n=200 | Fixed Normal D=0.071680 | Selected D=0.029182 | Mean improvement=0.042498 | 95% CI=[0.034476, 0.050521]
+
+
+RESULTS BY TRUE GENERATING DISTRIBUTION
+------------------------------------------------------------------------
+exponential | n= 20 | Fixed Normal D=0.190400 | Selected D=0.090235 | Mean improvement=0.100166 | 95% CI=[0.079117, 0.121214]
+exponential | n= 50 | Fixed Normal D=0.166782 | Selected D=0.056500 | Mean improvement=0.110281 | 95% CI=[0.099378, 0.121185]
+exponential | n=100 | Fixed Normal D=0.156997 | Selected D=0.032810 | Mean improvement=0.124186 | 95% CI=[0.113237, 0.135136]
+exponential | n=200 | Fixed Normal D=0.155183 | Selected D=0.025692 | Mean improvement=0.129491 | 95% CI=[0.121457, 0.137525]
+gamma | n= 20 | Fixed Normal D=0.107624 | Selected D=0.087896 | Mean improvement=0.019728 | 95% CI=[0.003150, 0.036306]
+gamma | n= 50 | Fixed Normal D=0.082860 | Selected D=0.064107 | Mean improvement=0.018753 | 95% CI=[0.005241, 0.032265]
+gamma | n=100 | Fixed Normal D=0.079802 | Selected D=0.041410 | Mean improvement=0.038392 | 95% CI=[0.027288, 0.049495]
+gamma | n=200 | Fixed Normal D=0.065020 | Selected D=0.028072 | Mean improvement=0.036948 | 95% CI=[0.028960, 0.044936]
+lognormal | n= 20 | Fixed Normal D=0.119790 | Selected D=0.110187 | Mean improvement=0.009604 | 95% CI=[-0.001348, 0.020555]
+lognormal | n= 50 | Fixed Normal D=0.091693 | Selected D=0.073007 | Mean improvement=0.018686 | 95% CI=[0.007556, 0.029815]
+lognormal | n=100 | Fixed Normal D=0.081334 | Selected D=0.043919 | Mean improvement=0.037415 | 95% CI=[0.029719, 0.045112]
+lognormal | n=200 | Fixed Normal D=0.060760 | Selected D=0.032387 | Mean improvement=0.028372 | 95% CI=[0.021199, 0.035546]
+normal | n= 20 | Fixed Normal D=0.085445 | Selected D=0.089220 | Mean improvement=-0.003776 | 95% CI=[-0.009913, 0.002361]
+normal | n= 50 | Fixed Normal D=0.047960 | Selected D=0.055834 | Mean improvement=-0.007874 | 95% CI=[-0.012768, -0.002981]
+normal | n=100 | Fixed Normal D=0.038242 | Selected D=0.045663 | Mean improvement=-0.007421 | 95% CI=[-0.011650, -0.003193]
+normal | n=200 | Fixed Normal D=0.024131 | Selected D=0.030278 | Mean improvement=-0.006147 | 95% CI=[-0.010371, -0.001923]
+weibull | n= 20 | Fixed Normal D=0.094934 | Selected D=0.106348 | Mean improvement=-0.011414 | 95% CI=[-0.026300, 0.003471]
+weibull | n= 50 | Fixed Normal D=0.070652 | Selected D=0.064437 | Mean improvement=0.006215 | 95% CI=[-0.003294, 0.015723]
+weibull | n=100 | Fixed Normal D=0.067241 | Selected D=0.043255 | Mean improvement=0.023986 | 95% CI=[0.015811, 0.032161]
+weibull | n=200 | Fixed Normal D=0.053307 | Selected D=0.029480 | Mean improvement=0.023827 | 95% CI=[0.016262, 0.031393]
+
+Interpretation:
+- Positive improvement favours the KS-selected candidate.
+- Negative improvement favours the fitted Normal baseline.
+- An interval containing zero does not establish a clear
+  difference at the 5% two-sided level using this interval.
+
+The true theoretical distribution is used only by the
+evaluator for offline evaluation, never by System B.

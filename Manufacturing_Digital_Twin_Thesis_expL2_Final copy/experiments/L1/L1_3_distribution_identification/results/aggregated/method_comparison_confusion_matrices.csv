@@ -1,0 +1,16 @@
+method,true_distribution,normal,lognormal,gamma,weibull,exponential
+KS,normal,50,14,18,38,0
+KS,lognormal,6,72,30,12,0
+KS,gamma,3,34,59,24,0
+KS,weibull,11,7,27,75,0
+KS,exponential,1,11,27,57,24
+Fixed_Normal,normal,120,0,0,0,0
+Fixed_Normal,lognormal,120,0,0,0,0
+Fixed_Normal,gamma,120,0,0,0,0
+Fixed_Normal,weibull,120,0,0,0,0
+Fixed_Normal,exponential,120,0,0,0,0
+Random,normal,19,24,26,25,26
+Random,lognormal,21,26,23,28,22
+Random,gamma,19,31,26,23,21
+Random,weibull,21,30,24,20,25
+Random,exponential,20,23,20,31,26

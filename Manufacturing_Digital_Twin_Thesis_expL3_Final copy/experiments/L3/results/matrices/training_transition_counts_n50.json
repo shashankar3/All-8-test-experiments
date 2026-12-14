@@ -1,0 +1,37 @@
+{
+    "IDLE": {
+        "IDLE": 0,
+        "SETUP": 9,
+        "PROCESSING": 0,
+        "FAULTED": 1,
+        "REPAIR": 0
+    },
+    "SETUP": {
+        "IDLE": 0,
+        "SETUP": 0,
+        "PROCESSING": 10,
+        "FAULTED": 4,
+        "REPAIR": 0
+    },
+    "PROCESSING": {
+        "IDLE": 8,
+        "SETUP": 2,
+        "PROCESSING": 0,
+        "FAULTED": 2,
+        "REPAIR": 0
+    },
+    "FAULTED": {
+        "IDLE": 0,
+        "SETUP": 0,
+        "PROCESSING": 0,
+        "FAULTED": 0,
+        "REPAIR": 7
+    },
+    "REPAIR": {
+        "IDLE": 1,
+        "SETUP": 4,
+        "PROCESSING": 2,
+        "FAULTED": 0,
+        "REPAIR": 0
+    }
+}

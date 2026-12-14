@@ -1,0 +1,15 @@
+scenario,replication,seed,event_count_target,actual_event_count,event_target_reached,expected_failures,actual_failure_count,completed_restoration_count,failure_plan_complete,restoration_plan_complete,valid,reason
+S1_PILOT_NORMAL__N100,1,21261201,100,101,True,0,0,0,True,True,True,complete
+S1_PILOT_NORMAL__N100,2,21261202,100,101,True,0,0,0,True,True,True,complete
+S1_PILOT_NORMAL__N250,1,21261203,250,251,True,0,0,0,True,True,True,complete
+S1_PILOT_NORMAL__N250,2,21261204,250,252,True,0,0,0,True,True,True,complete
+S1_PILOT_NORMAL__N500,1,21261205,500,500,True,0,0,0,True,True,True,complete
+S1_PILOT_NORMAL__N500,2,21261206,500,502,True,0,0,0,True,True,True,complete
+S1_PILOT_IDLE__N100__CYCLES5,1,21261207,100,100,True,5,5,5,True,True,True,complete
+S1_PILOT_IDLE__N100__CYCLES5,2,21261208,100,100,True,5,5,5,True,True,True,complete
+S1_PILOT_SETUP__N100__CYCLES5,1,21261209,100,102,True,5,5,5,True,True,True,complete
+S1_PILOT_SETUP__N100__CYCLES5,2,21261210,100,102,True,5,5,5,True,True,True,complete
+S1_PILOT_PROCESSING__N100__CYCLES5,1,21261211,100,100,True,5,5,5,True,True,True,complete
+S1_PILOT_PROCESSING__N100__CYCLES5,2,21261212,100,102,True,5,5,5,True,True,True,complete
+S1_PILOT_MIXED__N100__CYCLES3,1,21261213,100,100,True,3,3,3,True,True,True,complete
+S1_PILOT_MIXED__N100__CYCLES3,2,21261214,100,100,True,3,3,3,True,True,True,complete
